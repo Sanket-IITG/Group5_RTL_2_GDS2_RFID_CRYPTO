@@ -1,0 +1,705 @@
+  -> PDK Verilog: 539 model files, used as library -y /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model (+ 2 UDP file(s) via -v)
+  -> SDF compiled: /storage/EE5239G5/verification/sim_gl_ss/sdf_build/crypto_rfid_top_ss_signoff.sdf.X
+  -> Corner ss | annotate=sdf | SDF=/storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf (MAXIMUM)
+>>> tb_present_sbox: SKIPPED at gate level -- instantiates a sub-module that does not exist in the flat gate-level netlist (FORCE_GL=1 to try anyway)
+>>> tb_present_pbox: SKIPPED at gate level -- instantiates a sub-module that does not exist in the flat gate-level netlist (FORCE_GL=1 to try anyway)
+>>> tb_present_80_cipher: SKIPPED at gate level -- instantiates a sub-module that does not exist in the flat gate-level netlist (FORCE_GL=1 to try anyway)
+>>> tb_dbb_oversampler: SKIPPED at gate level -- instantiates a sub-module that does not exist in the flat gate-level netlist (FORCE_GL=1 to try anyway)
+>>> tb_dbb_decoder: SKIPPED at gate level -- instantiates a sub-module that does not exist in the flat gate-level netlist (FORCE_GL=1 to try anyway)
+==============================================
+Running tb_crypto_rfid_top_mode2 (post-layout, ss) ...
+==============================================
+TOOL:	xrun	22.09-s003: Started on Nov 26, 2026 at 18:56:20 IST
+TOOL:	xrun(64)	22.09-s003: Started on Nov 26, 2026 at 18:56:22 IST
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+Recompiling... reason: file '/storage/EE5239G5/icc2_run/results/crypto_rfid_top_pnr.v' is newer than expected.
+	expected: Thu Nov 26 15:13:01 2026
+	actual:   Thu Nov 26 18:52:57 2026
+file: /storage/EE5239G5/icc2_run/results/crypto_rfid_top_pnr.v
+	module worklib.crypto_rfid_top:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/nd03d4.v
+	module vcs_sim_model.nd03d4:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/or03d2.v
+	module vcs_sim_model.or03d2:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/aoi311d1.v
+	module vcs_sim_model.aoi311d1:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/buffd4.v
+	module vcs_sim_model.buffd4:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/mtb_verilog.v
+xmvlog: *W,LIBNOU: Library "/storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v" given but not used.
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 1
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+		Caching library 'vcs_sim_model' ....... Done
+	Top level design units:
+		tb_crypto_rfid_top_mode2
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Annotating SDF timing data:
+		Compiled SDF file:     /storage/EE5239G5/verification/sim_gl_ss/sdf_build/crypto_rfid_top_ss_signoff.sdf.X
+		Log file:              sdf_annotate.log
+		Backannotation scope:  tb_crypto_rfid_top_mode2.dut
+		Configuration file:    
+		MTM control:           MAXIMUM
+		Scale factors:         
+		Scale type:            
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S) Z) of instance tb_crypto_rfid_top_mode2.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37507>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S) Z) of instance tb_crypto_rfid_top_mode2.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37508>.
+	Annotation completed with 0 Errors and 2 Warnings
+	SDF statistics: 
+		 No. of Pathdelays = 10418   	 No. of Disabled Pathdelays = 0        Annotated = 89.52% (9326/10418) 
+		 No. of Tchecks    = 6534    	 No. of Disabled Tchecks    = 0        Annotated = 100.00% (6534/6534) 
+				        Total(T) 	   Disabled(D) 	    Annotated(A)	  Percentage(A/(T-D))
+		 Path Delays	         10418	             0	              9326	                 89.52
+		      $width	          3267	             0	              3267	                100.00
+		     $recrem	          1089	             0	              1089	                100.00
+		  $setuphold	          2178	             0	              2178	                100.00
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.crypto_rfid_top:v <0x5949f00f>
+			streams:   1, words:   304
+		vcs_sim_model.aoim22d1:v <0x419e87a7>
+			streams:   0, words:     0
+		vcs_sim_model.aoim211d1:v <0x0aef92db>
+			streams:   0, words:     0
+		vcs_sim_model.oaim211d1:v <0x21da5a99>
+			streams:   0, words:     0
+		vcs_sim_model.aoim211d1:v <0x33cc1cd7>
+			streams:   0, words:     0
+		vcs_sim_model.aoim22d1:v <0x14aaaa86>
+			streams:   0, words:     0
+		vcs_sim_model.dfcrn2:v <0x375ccd3f>
+			streams:   0, words:     0
+	Building instance specific data structures.
+        0   (0x)    x         ?          :   0   :   0;  
+        |
+xmelab: *W,UDPRDT (/storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/mtb_verilog.v,982|8): UDP table entry is redundant.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                  3261      69
+		UDPs:                     1090       2
+		Primitives:               7082       6
+		Timing outputs:           3246      16
+		Registers:                1119      35
+		Scalar wires:             4930       -
+		Expanded wires:             64       2
+		Always blocks:               1       1
+		Initial blocks:              3       3
+		Cont. assignments:           0       5
+		Pseudo assignments:          9       9
+		Timing checks:            9801    1653
+		Interconnect:            11444     547
+		Delayed tcheck signals:   3267    1653
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.tb_crypto_rfid_top_mode2:sv
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+FlexNet Licensing checkout error: No such feature exists.
+Feature:       Incisive_HDL_Simulator
+License path:  5280@14.139.1.126:
+FlexNet Licensing error:-5,147.  System Error: 2 "No such file or directory"
+license file(s):  5280@14.139.1.126
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+FlexNet Licensing checkout error: No such feature exists.
+Feature:       Incisive_Enterprise_Simulator
+License path:  5280@14.139.1.126:
+FlexNet Licensing error:-5,147.  System Error: 2 "No such file or directory"
+license file(s):  5280@14.139.1.126
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+FlexNet Licensing checkout error: No such feature exists.
+Feature:       Xcelium_Limited_Single_Core
+License path:  5280@14.139.1.126:
+FlexNet Licensing error:-5,147.  System Error: 2 "No such file or directory"
+license file(s):  5280@14.139.1.126
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+Checkout succeeded: Xcelium_Single_Core/3F1B5757AA783123D682
+	License file: 5280@14.139.1.126
+	License Server: 5280@14.139.1.126
+Loading snapshot worklib.tb_crypto_rfid_top_mode2:sv .................... Done
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /home/Cadence_tools/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> # =============================================================================
+xcelium> # waves.tcl
+xcelium> # Xcelium SimVision waveform-database setup, passed to xrun via -input.
+xcelium> # Opens a waveform database and probes every signal in every scope (DUT and
+xcelium> # testbench alike) so you can browse anything after the fact in SimVision --
+xcelium> # for a project this size, "probe everything" is simpler and safer than
+xcelium> # hand-picking signals up front and discovering later you missed one.
+xcelium> #
+xcelium> # NOTE: I don't have access to a real Xcelium/SimVision installation to
+xcelium> # confirm this runs verbatim on your site's tool version -- this follows the
+xcelium> # standard Cadence `database`/`probe` Tcl command pattern, but if your site
+xcelium> # uses a different flow (e.g. .trn/.dsn conventions, a wrapper script, a
+xcelium> # different default database format), treat this as a starting point and
+xcelium> # check `xrun -help`, `man xrun`, or your site's setup docs.
+xcelium> # =============================================================================
+xcelium> 
+xcelium> database -open waves -shm -default
+Created default SHM database waves
+xcelium> probe -create -all -depth all -database waves
+xmsim: *W,PRHOPT: The design contains optimized signals. To improve simulation performance these signals are excluded.
+Created probe 1
+xcelium> 
+xcelium> run
+=== tb_crypto_rfid_top_mode2: 4 published PRESENT-80 vectors via APB ===
+PASS [key=0 pt=0]: ciphertext=5579c1387b228445 matches expected
+PASS [key=0 pt=0]: STATUS_REG DONE bit correctly cleared on read
+PASS [key=FF..FF pt=0]: ciphertext=e72c46c0f5945049 matches expected
+PASS [key=FF..FF pt=0]: STATUS_REG DONE bit correctly cleared on read
+PASS [key=0 pt=FF..FF]: ciphertext=a112ffc72f68417b matches expected
+PASS [key=0 pt=FF..FF]: STATUS_REG DONE bit correctly cleared on read
+PASS [key=FF..FF pt=FF..FF]: ciphertext=3333dcd3213210d2 matches expected
+PASS [key=FF..FF pt=FF..FF]: STATUS_REG DONE bit correctly cleared on read
+=== Shadow-register write-protection check (write DATA_0 while busy) ===
+PASS: spurious write while busy was correctly ignored
+*** tb_crypto_rfid_top_mode2: ALL CASES PASSED ***
+Simulation complete via $finish(1) at time 6310 NS + 0
+/storage/EE5239G5/verification/tb/tb_crypto_rfid_top_mode2.sv:207         $finish;
+xcelium> exit
+TOOL:	xrun(64)	22.09-s003: Exiting on Nov 26, 2026 at 18:56:36 IST  (total: 00:00:14)
+>>> tb_crypto_rfid_top_mode2: ALL CASES PASSED
+    SDF: xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S) Z) of instance tb_crypto_rfid_top_mode2.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37508>.
+    	Annotating SDF timing data:
+    		Log file:              sdf_annotate.log
+    xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S) Z) of instance tb_crypto_rfid_top_mode2.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37507>.
+==============================================
+Running tb_crypto_rfid_top_mode0 (post-layout, ss) ...
+==============================================
+TOOL:	xrun	22.09-s003: Started on Nov 26, 2026 at 18:56:36 IST
+TOOL:	xrun(64)	22.09-s003: Started on Nov 26, 2026 at 18:56:36 IST
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+Recompiling... reason: file '/storage/EE5239G5/icc2_run/results/crypto_rfid_top_pnr.v' is newer than expected.
+	expected: Thu Nov 26 15:13:01 2026
+	actual:   Thu Nov 26 18:52:57 2026
+file: /storage/EE5239G5/icc2_run/results/crypto_rfid_top_pnr.v
+	module worklib.crypto_rfid_top:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/nd03d4.v
+	module vcs_sim_model.nd03d4:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/or03d2.v
+	module vcs_sim_model.or03d2:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/aoi311d1.v
+	module vcs_sim_model.aoi311d1:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/buffd4.v
+	module vcs_sim_model.buffd4:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/mtb_verilog.v
+xmvlog: *W,LIBNOU: Library "/storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v" given but not used.
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 1
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+		Caching library 'vcs_sim_model' ....... Done
+	Top level design units:
+		tb_crypto_rfid_top_mode0
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Annotating SDF timing data:
+		Compiled SDF file:     /storage/EE5239G5/verification/sim_gl_ss/sdf_build/crypto_rfid_top_ss_signoff.sdf.X
+		Log file:              sdf_annotate.log
+		Backannotation scope:  tb_crypto_rfid_top_mode0.dut
+		Configuration file:    
+		MTM control:           MAXIMUM
+		Scale factors:         
+		Scale type:            
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S) Z) of instance tb_crypto_rfid_top_mode0.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37507>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S) Z) of instance tb_crypto_rfid_top_mode0.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37508>.
+	Annotation completed with 0 Errors and 2 Warnings
+	SDF statistics: 
+		 No. of Pathdelays = 10418   	 No. of Disabled Pathdelays = 0        Annotated = 89.52% (9326/10418) 
+		 No. of Tchecks    = 6534    	 No. of Disabled Tchecks    = 0        Annotated = 100.00% (6534/6534) 
+				        Total(T) 	   Disabled(D) 	    Annotated(A)	  Percentage(A/(T-D))
+		 Path Delays	         10418	             0	              9326	                 89.52
+		      $width	          3267	             0	              3267	                100.00
+		     $recrem	          1089	             0	              1089	                100.00
+		  $setuphold	          2178	             0	              2178	                100.00
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.crypto_rfid_top:v <0x5949f00f>
+			streams:   1, words:   304
+		vcs_sim_model.aoim22d1:v <0x419e87a7>
+			streams:   0, words:     0
+		vcs_sim_model.aoim211d1:v <0x0aef92db>
+			streams:   0, words:     0
+		vcs_sim_model.oaim211d1:v <0x21da5a99>
+			streams:   0, words:     0
+		vcs_sim_model.aoim211d1:v <0x33cc1cd7>
+			streams:   0, words:     0
+		vcs_sim_model.aoim22d1:v <0x14aaaa86>
+			streams:   0, words:     0
+		vcs_sim_model.dfcrn2:v <0x375ccd3f>
+			streams:   0, words:     0
+	Building instance specific data structures.
+        0   (0x)    x         ?          :   0   :   0;  
+        |
+xmelab: *W,UDPRDT (/storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/mtb_verilog.v,982|8): UDP table entry is redundant.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                  3261      69
+		UDPs:                     1090       2
+		Primitives:               7082       6
+		Timing outputs:           3246      16
+		Registers:                1120      36
+		Scalar wires:             4930       -
+		Expanded wires:             64       2
+		Always blocks:               1       1
+		Initial blocks:              3       3
+		Cont. assignments:           0       5
+		Pseudo assignments:          9       9
+		Timing checks:            9801    1653
+		Interconnect:            11444     547
+		Delayed tcheck signals:   3267    1653
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.tb_crypto_rfid_top_mode0:sv
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+FlexNet Licensing checkout error: No such feature exists.
+Feature:       Incisive_HDL_Simulator
+License path:  5280@14.139.1.126:
+FlexNet Licensing error:-5,147.  System Error: 2 "No such file or directory"
+license file(s):  5280@14.139.1.126
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+FlexNet Licensing checkout error: No such feature exists.
+Feature:       Incisive_Enterprise_Simulator
+License path:  5280@14.139.1.126:
+FlexNet Licensing error:-5,147.  System Error: 2 "No such file or directory"
+license file(s):  5280@14.139.1.126
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+FlexNet Licensing checkout error: No such feature exists.
+Feature:       Xcelium_Limited_Single_Core
+License path:  5280@14.139.1.126:
+FlexNet Licensing error:-5,147.  System Error: 2 "No such file or directory"
+license file(s):  5280@14.139.1.126
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+Checkout succeeded: Xcelium_Single_Core/3F1B5757AA783123D682
+	License file: 5280@14.139.1.126
+	License Server: 5280@14.139.1.126
+Loading snapshot worklib.tb_crypto_rfid_top_mode0:sv .................... Done
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /home/Cadence_tools/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> # =============================================================================
+xcelium> # waves.tcl
+xcelium> # Xcelium SimVision waveform-database setup, passed to xrun via -input.
+xcelium> # Opens a waveform database and probes every signal in every scope (DUT and
+xcelium> # testbench alike) so you can browse anything after the fact in SimVision --
+xcelium> # for a project this size, "probe everything" is simpler and safer than
+xcelium> # hand-picking signals up front and discovering later you missed one.
+xcelium> #
+xcelium> # NOTE: I don't have access to a real Xcelium/SimVision installation to
+xcelium> # confirm this runs verbatim on your site's tool version -- this follows the
+xcelium> # standard Cadence `database`/`probe` Tcl command pattern, but if your site
+xcelium> # uses a different flow (e.g. .trn/.dsn conventions, a wrapper script, a
+xcelium> # different default database format), treat this as a starting point and
+xcelium> # check `xrun -help`, `man xrun`, or your site's setup docs.
+xcelium> # =============================================================================
+xcelium> 
+xcelium> database -open waves -shm -default
+Created default SHM database waves
+xcelium> probe -create -all -depth all -database waves
+xmsim: *W,PRHOPT: The design contains optimized signals. To improve simulation performance these signals are excluded.
+Created probe 1
+xcelium> 
+xcelium> run
+=== tb_crypto_rfid_top_mode0: full chain, real raw-waveform timing ===
+(each vector takes ~35-40k clock cycles to simulate -- this is expected)
+PASS [payload=0x00x8 key=0]: full chain (raw RF -> oversampler -> decoder -> cipher -> APB) produced 5579c1387b228445
+PASS [payload=0xFFx8 key=0]: full chain (raw RF -> oversampler -> decoder -> cipher -> APB) produced a112ffc72f68417b
+PASS [payload=0x00x8 key=FF..FF]: full chain (raw RF -> oversampler -> decoder -> cipher -> APB) produced e72c46c0f5945049
+*** tb_crypto_rfid_top_mode0: ALL CASES PASSED ***
+Simulation complete via $finish(1) at time 2238610 NS + 0
+/storage/EE5239G5/verification/tb/tb_crypto_rfid_top_mode0.sv:200         $finish;
+xcelium> exit
+TOOL:	xrun(64)	22.09-s003: Exiting on Nov 26, 2026 at 18:57:13 IST  (total: 00:00:37)
+>>> tb_crypto_rfid_top_mode0: ALL CASES PASSED
+    SDF: xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S) Z) of instance tb_crypto_rfid_top_mode0.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37508>.
+    	Annotating SDF timing data:
+    		Log file:              sdf_annotate.log
+    xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S) Z) of instance tb_crypto_rfid_top_mode0.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37507>.
+==============================================
+Running tb_crypto_rfid_top_mode1 (post-layout, ss) ...
+==============================================
+TOOL:	xrun	22.09-s003: Started on Nov 26, 2026 at 18:57:13 IST
+TOOL:	xrun(64)	22.09-s003: Started on Nov 26, 2026 at 18:57:14 IST
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+Recompiling... reason: file '/storage/EE5239G5/icc2_run/results/crypto_rfid_top_pnr.v' is newer than expected.
+	expected: Thu Nov 26 15:13:01 2026
+	actual:   Thu Nov 26 18:52:57 2026
+file: /storage/EE5239G5/icc2_run/results/crypto_rfid_top_pnr.v
+	module worklib.crypto_rfid_top:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/nd03d4.v
+	module vcs_sim_model.nd03d4:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/or03d2.v
+	module vcs_sim_model.or03d2:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/aoi311d1.v
+	module vcs_sim_model.aoi311d1:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/buffd4.v
+	module vcs_sim_model.buffd4:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/mtb_verilog.v
+xmvlog: *W,LIBNOU: Library "/storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v" given but not used.
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 1
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+		Caching library 'vcs_sim_model' ....... Done
+	Top level design units:
+		tb_crypto_rfid_top_mode1
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Annotating SDF timing data:
+		Compiled SDF file:     /storage/EE5239G5/verification/sim_gl_ss/sdf_build/crypto_rfid_top_ss_signoff.sdf.X
+		Log file:              sdf_annotate.log
+		Backannotation scope:  tb_crypto_rfid_top_mode1.dut
+		Configuration file:    
+		MTM control:           MAXIMUM
+		Scale factors:         
+		Scale type:            
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S) Z) of instance tb_crypto_rfid_top_mode1.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37507>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S) Z) of instance tb_crypto_rfid_top_mode1.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37508>.
+	Annotation completed with 0 Errors and 2 Warnings
+	SDF statistics: 
+		 No. of Pathdelays = 10418   	 No. of Disabled Pathdelays = 0        Annotated = 89.52% (9326/10418) 
+		 No. of Tchecks    = 6534    	 No. of Disabled Tchecks    = 0        Annotated = 100.00% (6534/6534) 
+				        Total(T) 	   Disabled(D) 	    Annotated(A)	  Percentage(A/(T-D))
+		 Path Delays	         10418	             0	              9326	                 89.52
+		      $width	          3267	             0	              3267	                100.00
+		     $recrem	          1089	             0	              1089	                100.00
+		  $setuphold	          2178	             0	              2178	                100.00
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.crypto_rfid_top:v <0x5949f00f>
+			streams:   1, words:   304
+		vcs_sim_model.aoim22d1:v <0x419e87a7>
+			streams:   0, words:     0
+		vcs_sim_model.aoim211d1:v <0x0aef92db>
+			streams:   0, words:     0
+		vcs_sim_model.oaim211d1:v <0x21da5a99>
+			streams:   0, words:     0
+		vcs_sim_model.aoim211d1:v <0x33cc1cd7>
+			streams:   0, words:     0
+		vcs_sim_model.aoim22d1:v <0x14aaaa86>
+			streams:   0, words:     0
+		vcs_sim_model.dfcrn2:v <0x375ccd3f>
+			streams:   0, words:     0
+	Building instance specific data structures.
+        0   (0x)    x         ?          :   0   :   0;  
+        |
+xmelab: *W,UDPRDT (/storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/mtb_verilog.v,982|8): UDP table entry is redundant.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                  3261      69
+		UDPs:                     1090       2
+		Primitives:               7082       6
+		Timing outputs:           3246      16
+		Registers:                1135      51
+		Scalar wires:             4930       -
+		Expanded wires:             64       2
+		Always blocks:               1       1
+		Initial blocks:              3       3
+		Cont. assignments:           0       5
+		Pseudo assignments:          9       9
+		Timing checks:            9801    1653
+		Interconnect:            11444     547
+		Delayed tcheck signals:   3267    1653
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.tb_crypto_rfid_top_mode1:sv
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+FlexNet Licensing checkout error: No such feature exists.
+Feature:       Incisive_HDL_Simulator
+License path:  5280@14.139.1.126:
+FlexNet Licensing error:-5,147.  System Error: 2 "No such file or directory"
+license file(s):  5280@14.139.1.126
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+FlexNet Licensing checkout error: No such feature exists.
+Feature:       Incisive_Enterprise_Simulator
+License path:  5280@14.139.1.126:
+FlexNet Licensing error:-5,147.  System Error: 2 "No such file or directory"
+license file(s):  5280@14.139.1.126
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+FlexNet Licensing checkout error: No such feature exists.
+Feature:       Xcelium_Limited_Single_Core
+License path:  5280@14.139.1.126:
+FlexNet Licensing error:-5,147.  System Error: 2 "No such file or directory"
+license file(s):  5280@14.139.1.126
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+Checkout succeeded: Xcelium_Single_Core/3F1B5757AA783123D682
+	License file: 5280@14.139.1.126
+	License Server: 5280@14.139.1.126
+Loading snapshot worklib.tb_crypto_rfid_top_mode1:sv .................... Done
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /home/Cadence_tools/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> # =============================================================================
+xcelium> # waves.tcl
+xcelium> # Xcelium SimVision waveform-database setup, passed to xrun via -input.
+xcelium> # Opens a waveform database and probes every signal in every scope (DUT and
+xcelium> # testbench alike) so you can browse anything after the fact in SimVision --
+xcelium> # for a project this size, "probe everything" is simpler and safer than
+xcelium> # hand-picking signals up front and discovering later you missed one.
+xcelium> #
+xcelium> # NOTE: I don't have access to a real Xcelium/SimVision installation to
+xcelium> # confirm this runs verbatim on your site's tool version -- this follows the
+xcelium> # standard Cadence `database`/`probe` Tcl command pattern, but if your site
+xcelium> # uses a different flow (e.g. .trn/.dsn conventions, a wrapper script, a
+xcelium> # different default database format), treat this as a starting point and
+xcelium> # check `xrun -help`, `man xrun`, or your site's setup docs.
+xcelium> # =============================================================================
+xcelium> 
+xcelium> database -open waves -shm -default
+Created default SHM database waves
+xcelium> probe -create -all -depth all -database waves
+xmsim: *W,PRHOPT: The design contains optimized signals. To improve simulation performance these signals are excluded.
+Created probe 1
+xcelium> 
+xcelium> run
+=== tb_crypto_rfid_top_mode1: Mode 1 DBB Loopback, OSR=8, 576-bit register ===
+(each vector takes ~34,500 clock cycles to simulate -- expected)
+
+--- TEST 1: all-zero stream (expect no DATA_READY) ---
+PASS [no-signal]: DATA_READY correctly stays clear for all-zero stream
+
+Warning!  Timing violation
+           $setuphold<setup>( posedge CP &&& (CDN == 1'b1):801270930 PS, negedge D &&& (CDN == 1'b1):801270857 PS,  0.257 : 257 PS,  0.000 : 0 FS );
+            File: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/dfcrn2.v, line = 66
+           Scope: tb_crypto_rfid_top_mode1.dut.status_read_d_reg
+            Time: 801270930 PS
+
+
+--- TEST 2: payload 8x 0x00 (expect frame_data=0x0000000000000000) ---
+[8x0x00] Loading loopback register and triggering...
+PASS [8x0x00]: frame_data=0000000000000000 matches expected
+PASS [8x0x00]: STATUS_REG DATA_READY correctly cleared on read
+
+Warning!  Timing violation
+           $setuphold<setup>( posedge CP &&& (CDN == 1'b1):1494890930 PS, negedge D &&& (CDN == 1'b1):1494890857 PS,  0.257 : 257 PS,  0.000 : 0 FS );
+            File: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/dfcrn2.v, line = 66
+           Scope: tb_crypto_rfid_top_mode1.dut.status_read_d_reg
+            Time: 1494890930 PS
+
+
+--- TEST 3: payload 8x 0xFF (expect frame_data=0xFFFFFFFFFFFFFFFF) ---
+[8x0xFF] Loading loopback register and triggering...
+PASS [8x0xFF]: frame_data=ffffffffffffffff matches expected
+PASS [8x0xFF]: STATUS_REG DATA_READY correctly cleared on read
+
+Warning!  Timing violation
+           $setuphold<setup>( posedge CP &&& (CDN == 1'b1):2188510930 PS, negedge D &&& (CDN == 1'b1):2188510857 PS,  0.257 : 257 PS,  0.000 : 0 FS );
+            File: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/dfcrn2.v, line = 66
+           Scope: tb_crypto_rfid_top_mode1.dut.status_read_d_reg
+            Time: 2188510930 PS
+
+
+--- TEST 4: back-to-back loopback (no reset between vectors) ---
+PASS [back-to-back run 1]: frame_data=0000000000000000
+PASS [back-to-back run 2]: frame_data=ffffffffffffffff
+
+--- TEST 5: mode isolation (Mode1 -> Mode2 -> Mode1) ---
+PASS [isolation/mode2]: ciphertext=5579c1387b228445 correct
+[isolation/mode1-after-mode2] Loading loopback register and triggering...
+PASS [isolation/mode1-after-mode2]: frame_data=ffffffffffffffff matches expected
+PASS [isolation/mode1-after-mode2]: STATUS_REG DATA_READY correctly cleared on read
+
+=================================================
+*** tb_crypto_rfid_top_mode1: ALL TESTS PASSED ***
+=================================================
+Simulation complete via $finish(1) at time 4270470 NS + 0
+/storage/EE5239G5/verification/tb/tb_crypto_rfid_top_mode1.sv:425         $finish;
+xcelium> exit
+TOOL:	xrun(64)	22.09-s003: Exiting on Nov 26, 2026 at 18:58:18 IST  (total: 00:01:04)
+>>> tb_crypto_rfid_top_mode1: could not determine pass/fail from log -- check run_tb_crypto_rfid_top_mode1/tb_crypto_rfid_top_mode1.log manually
+    SDF: xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S) Z) of instance tb_crypto_rfid_top_mode1.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37508>.
+    	Annotating SDF timing data:
+    		Log file:              sdf_annotate.log
+    xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S) Z) of instance tb_crypto_rfid_top_mode1.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37507>.
+>>> tb_mode1_group_a: SKIPPED at gate level -- uses white-box probes (dut.decoder_inst.*, dut.loopback_shift ...) that do not exist after flattening (FORCE_GL=1 to try anyway)
+>>> tb_mode1_group_b: SKIPPED at gate level -- uses white-box probes (dut.decoder_inst.*, dut.loopback_shift ...) that do not exist after flattening (FORCE_GL=1 to try anyway)
+>>> tb_mode1_group_c: SKIPPED at gate level -- uses white-box probes (dut.decoder_inst.*, dut.loopback_shift ...) that do not exist after flattening (FORCE_GL=1 to try anyway)
+>>> tb_mode1_group_d: SKIPPED at gate level -- uses white-box probes (dut.decoder_inst.*, dut.loopback_shift ...) that do not exist after flattening (FORCE_GL=1 to try anyway)
+==============================================
+Running tb_mode_switching_permutations (post-layout, ss) ...
+==============================================
+TOOL:	xrun	22.09-s003: Started on Nov 26, 2026 at 18:58:18 IST
+TOOL:	xrun(64)	22.09-s003: Started on Nov 26, 2026 at 18:58:18 IST
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+Recompiling... reason: file '/storage/EE5239G5/icc2_run/results/crypto_rfid_top_pnr.v' is newer than expected.
+	expected: Thu Nov 26 15:13:01 2026
+	actual:   Thu Nov 26 18:52:57 2026
+file: /storage/EE5239G5/icc2_run/results/crypto_rfid_top_pnr.v
+	module worklib.crypto_rfid_top:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/nd03d4.v
+	module vcs_sim_model.nd03d4:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/or03d2.v
+	module vcs_sim_model.or03d2:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/aoi311d1.v
+	module vcs_sim_model.aoi311d1:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/buffd4.v
+	module vcs_sim_model.buffd4:v
+		errors: 0, warnings: 0
+file: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/mtb_verilog.v
+xmvlog: *W,LIBNOU: Library "/storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v" given but not used.
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 1
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+		Caching library 'vcs_sim_model' ....... Done
+	Top level design units:
+		tb_mode_switching_permutations
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Annotating SDF timing data:
+		Compiled SDF file:     /storage/EE5239G5/verification/sim_gl_ss/sdf_build/crypto_rfid_top_ss_signoff.sdf.X
+		Log file:              sdf_annotate.log
+		Backannotation scope:  tb_mode_switching_permutations.dut
+		Configuration file:    
+		MTM control:           MAXIMUM
+		Scale factors:         
+		Scale type:            
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S) Z) of instance tb_mode_switching_permutations.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37507>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S) Z) of instance tb_mode_switching_permutations.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37508>.
+	Annotation completed with 0 Errors and 2 Warnings
+	SDF statistics: 
+		 No. of Pathdelays = 10418   	 No. of Disabled Pathdelays = 0        Annotated = 89.52% (9326/10418) 
+		 No. of Tchecks    = 6534    	 No. of Disabled Tchecks    = 0        Annotated = 100.00% (6534/6534) 
+				        Total(T) 	   Disabled(D) 	    Annotated(A)	  Percentage(A/(T-D))
+		 Path Delays	         10418	             0	              9326	                 89.52
+		      $width	          3267	             0	              3267	                100.00
+		     $recrem	          1089	             0	              1089	                100.00
+		  $setuphold	          2178	             0	              2178	                100.00
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.crypto_rfid_top:v <0x5949f00f>
+			streams:   1, words:   304
+		vcs_sim_model.aoim22d1:v <0x419e87a7>
+			streams:   0, words:     0
+		vcs_sim_model.aoim211d1:v <0x0aef92db>
+			streams:   0, words:     0
+		vcs_sim_model.oaim211d1:v <0x21da5a99>
+			streams:   0, words:     0
+		vcs_sim_model.aoim211d1:v <0x33cc1cd7>
+			streams:   0, words:     0
+		vcs_sim_model.aoim22d1:v <0x14aaaa86>
+			streams:   0, words:     0
+		vcs_sim_model.dfcrn2:v <0x375ccd3f>
+			streams:   0, words:     0
+	Building instance specific data structures.
+        0   (0x)    x         ?          :   0   :   0;  
+        |
+xmelab: *W,UDPRDT (/storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/mtb_verilog.v,982|8): UDP table entry is redundant.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                  3261      69
+		UDPs:                     1090       2
+		Primitives:               7082       6
+		Timing outputs:           3246      16
+		Registers:                1137      53
+		Scalar wires:             4930       -
+		Expanded wires:             64       2
+		Always blocks:               1       1
+		Initial blocks:              3       3
+		Cont. assignments:           0       5
+		Pseudo assignments:          9       9
+		Timing checks:            9801    1653
+		Interconnect:            11444     547
+		Delayed tcheck signals:   3267    1653
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.tb_mode_switching_permutations:sv
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+FlexNet Licensing checkout error: No such feature exists.
+Feature:       Incisive_HDL_Simulator
+License path:  5280@14.139.1.126:
+FlexNet Licensing error:-5,147.  System Error: 2 "No such file or directory"
+license file(s):  5280@14.139.1.126
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+FlexNet Licensing checkout error: No such feature exists.
+Feature:       Incisive_Enterprise_Simulator
+License path:  5280@14.139.1.126:
+FlexNet Licensing error:-5,147.  System Error: 2 "No such file or directory"
+license file(s):  5280@14.139.1.126
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+FlexNet Licensing checkout error: No such feature exists.
+Feature:       Xcelium_Limited_Single_Core
+License path:  5280@14.139.1.126:
+FlexNet Licensing error:-5,147.  System Error: 2 "No such file or directory"
+license file(s):  5280@14.139.1.126
+WARNING:Hostname to IPv4 and IPv6 address lookup failed for the host cadence-c2s
+Checkout succeeded: Xcelium_Single_Core/3F1B5757AA783123D682
+	License file: 5280@14.139.1.126
+	License Server: 5280@14.139.1.126
+Loading snapshot worklib.tb_mode_switching_permutations:sv .................... Done
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /home/Cadence_tools/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> # =============================================================================
+xcelium> # waves.tcl
+xcelium> # Xcelium SimVision waveform-database setup, passed to xrun via -input.
+xcelium> # Opens a waveform database and probes every signal in every scope (DUT and
+xcelium> # testbench alike) so you can browse anything after the fact in SimVision --
+xcelium> # for a project this size, "probe everything" is simpler and safer than
+xcelium> # hand-picking signals up front and discovering later you missed one.
+xcelium> #
+xcelium> # NOTE: I don't have access to a real Xcelium/SimVision installation to
+xcelium> # confirm this runs verbatim on your site's tool version -- this follows the
+xcelium> # standard Cadence `database`/`probe` Tcl command pattern, but if your site
+xcelium> # uses a different flow (e.g. .trn/.dsn conventions, a wrapper script, a
+xcelium> # different default database format), treat this as a starting point and
+xcelium> # check `xrun -help`, `man xrun`, or your site's setup docs.
+xcelium> # =============================================================================
+xcelium> 
+xcelium> database -open waves -shm -default
+Created default SHM database waves
+xcelium> probe -create -all -depth all -database waves
+xmsim: *W,PRHOPT: The design contains optimized signals. To improve simulation performance these signals are excluded.
+Created probe 1
+xcelium> 
+xcelium> run
+================================================================
+ tb_mode_switching_permutations: Test 5 - Mode Switching
+================================================================
+
+--- TESTCASE: mode01 (Mode 0 -> Mode 1) ---
+  > Switch to Mode 0 (Zeros Payload)
+    [MODE 0] PASS! Output: 5579c1387b228445
+  > Switch to Mode 1 (Ones Payload)
+    [MODE 1] PASS! Output: ffffffffffffffff
+
+--- TESTCASE: mode10 (Mode 1 -> Mode 0) ---
+  > Switch to Mode 1 (Zeros Payload)
+    [MODE 1] PASS! Output: 0000000000000000
+  > Switch to Mode 0 (Ones Payload)
+    [MODE 0] PASS! Output: a112ffc72f68417b
+
+--- TESTCASE: mode12 (Mode 1 -> Mode 2) ---
+  > Switch to Mode 1 (Zeros Payload)
+    [MODE 1] PASS! Output: 0000000000000000
+  > Switch to Mode 2 (Ones Payload)
+    [MODE 2] PASS! Output: a112ffc72f68417b
+
+================================================================
+*** tb_mode_switching_permutations: ALL TESTS PASSED (0 errors) ***
+================================================================
+Simulation complete via $finish(1) at time 3574450 NS + 0
+/storage/EE5239G5/verification/tb/tb_mode_switching_permutations.sv:437         $finish;
+xcelium> exit
+TOOL:	xrun(64)	22.09-s003: Exiting on Nov 26, 2026 at 18:59:11 IST  (total: 00:00:53)
+>>> tb_mode_switching_permutations: could not determine pass/fail from log -- check run_tb_mode_switching_permutations/tb_mode_switching_permutations.log manually
+    SDF: xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S) Z) of instance tb_mode_switching_permutations.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37508>.
+    	Annotating SDF timing data:
+    		Log file:              sdf_annotate.log
+    xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S) Z) of instance tb_mode_switching_permutations.dut.U2071 of module mx02d0 </storage/EE5239G5/primetime_run/outputs/crypto_rfid_top_ss_signoff.sdf, line 37507>.

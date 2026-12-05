@@ -1,0 +1,125 @@
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+****************************************
+ Report : clock settings
+ Design : crypto_rfid_top_place
+ Date   : Thu Nov 26 17:35:17 2026
+****************************************
+
+
+======================================
+Configurations 
+======================================
+
+##Global
+  Corner = ff
+    Max transition: 3.000
+    Max capacitance: 2.000
+    Target skew: 0.200
+    Target latency: 1.000
+  Corner = ss
+    Max transition: 3.000
+    Max capacitance: 2.000
+    Target skew: 0 (default)
+    Target latency: Not specified
+
+##clk
+  Corner = ff
+    Max transition: 3.000
+    Max capacitance: 2.000
+    Target skew: 3.000
+    Target latency: 1.000
+  Corner = ss
+    Max transition: 3.000
+    Max capacitance: 2.000
+    Target skew: 3.000
+    Target latency: Not specified
+
+
+======================================
+Routing Rules 
+======================================
+
+##Global
+Routing rule for sink nets: Not specified
+Routing rule for internal nets: Not specified
+Routing rule for root nets: Not specified
+Routing rule for all nets: clk_ndr  Min Layer:M3 Max Layer:TOP_M
+Net-based routing rules (by set_clock_routing_rule): Not specified
+Net-based routing rules (by set_routing_rule): Not specified
+
+##clk
+Routing rule for sink nets: Not specified
+Routing rule for internal nets: Not specified
+Routing rule for root nets: Not specified
+Routing rule for all nets: Not specified
+Net-based routing rules (by set_clock_routing_rule): Not specified
+Net-based routing rules (by set_routing_rule): Not specified
+
+
+======================================
+Buffers and Inverters 
+======================================
+
+##Buffers
+Name                                   Area      Max Transition       Max Load
+------------------------------------------------------------------------------
+scl180_fs120/dl04d1                  40.768                 inf          0.300
+scl180_fs120/bufbd7                  43.904                 inf          2.100
+scl180_fs120/buffd2                  18.816                 inf          0.600
+scl180_fs120/dl03d1                  31.360                 inf          0.300
+scl180_fs120/bufbdf                  59.584                 inf          4.500
+scl180_fs120/buffda                  40.768                 inf          3.000
+scl180_fs120/dl02d2                  31.360                 inf          0.600
+scl180_fs120/dl03d4                  50.176                 inf          1.200
+scl180_fs120/dl04d2                  53.312                 inf          0.600
+scl180_fs120/dl02d1                  28.224                 inf          0.300
+scl180_fs120/dl01d4                  34.496                 inf          1.200
+scl180_fs120/buffd3                  15.680                 inf          0.900
+scl180_fs120/bufbda                  53.312                 inf          3.000
+scl180_fs120/bufbdk                  75.264                 inf          6.000
+scl180_fs120/buffd4                  25.088                 inf          1.200
+scl180_fs120/dl04d4                  56.448                 inf          1.200
+scl180_fs120/dl02d4                  34.496                 inf          1.200
+scl180_fs120/bufbd4                  21.952                 inf          1.200
+scl180_fs120/dl01d2                  28.224                 inf          0.600
+scl180_fs120/bufbd3                  21.952                 inf          0.900
+scl180_fs120/bufbd1                  15.680                 inf          0.300
+scl180_fs120/dl01d1                  25.088                 inf          0.300
+scl180_fs120/buffd7                  31.360                 inf          2.100
+scl180_fs120/bufbd2                  18.816                 inf          0.600
+scl180_fs120/buffd1                  12.544                 inf          0.300
+scl180_fs120/dl03d2                  43.904                 inf          0.600
+
+##Inverters
+Name                                   Area      Max Transition       Max Load
+------------------------------------------------------------------------------
+scl180_fs120/inv0d2                  12.544                 inf          0.600
+scl180_fs120/invbda                  37.632                 inf          3.000
+scl180_fs120/inv0da                  31.360                 inf          3.000
+scl180_fs120/invbdk                  65.856                 inf          6.000
+scl180_fs120/inv0d1                   9.408                 inf          0.300
+scl180_fs120/inv0d7                  28.224                 inf          2.100
+scl180_fs120/invbd4                  21.952                 inf          1.200
+scl180_fs120/invbd2                  15.680                 inf          0.600
+scl180_fs120/inv0d0                   6.272                 inf          0.150
+scl180_fs120/invbd7                  31.360                 inf          2.100
+scl180_fs120/invbdf                  50.176                 inf          4.500
+scl180_fs120/inv0d4                  18.816                 inf          1.200
+
+
+======================================
+Spacing Rules 
+======================================
+
+##By design
+No by design spacing rule is specified
+
+##By clock
+No by clock spacing rule is specified
+
+##By libcell
+No by libcell spacing rule is specified
+
+##By clock and libcell
+No by clock and libcell spacing rule is specified
+1

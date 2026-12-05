@@ -1,0 +1,76 @@
+
+
+==================================================================================
+=== CALIBRE::DRC-H SUMMARY REPORT
+===
+Execution Date/Time:       Thu Nov 26 18:53:11 2026
+Calibre Version:           v2022.4_37.20    Fri Dec 2 17:43:09 PST 2022
+Rule File Pathname:        antenna_runset.svf
+Rule File Title:           
+Layout System:             GDS
+Layout Path(s):            /storage/EE5239G5/icc2_run/results/crypto_rfid_top.gds
+Layout Primary Cell:       crypto_rfid_top
+Current Directory:         /storage/EE5239G5/calibre_run/antenna
+User Name:                 EE5239G5
+Maximum Results/RuleCheck: ALL
+Maximum Result Vertices:   4096
+DRC Results Database:      crypto_rfid_top_antenna.results (ASCII)
+Layout Depth:              ALL
+Text Depth:                PRIMARY
+Summary Report File:       crypto_rfid_top_antenna.summary (REPLACE)
+Geometry Flagging:         ACUTE = YES  SKEW = YES  ANGLED = NO  OFFGRID = YES
+                           NONSIMPLE POLYGON = NO  NONSIMPLE PATH = NO
+Excluded Cells:           
+CheckText Mapping:         COMMENT TEXT + RULE FILE INFORMATION
+Layers:                    MEMORY-BASED
+Keep Empty Checks:         NO
+----------------------------------------------------------------------------------
+--- RUNTIME WARNINGS
+---
+----------------------------------------------------------------------------------
+--- ORIGINAL LAYER STATISTICS
+---
+LAYER SPC_stack ... TOTAL Original Geometry Count = 0     (0)
+LAYER CE .......... TOTAL Original Geometry Count = 0     (0)
+LAYER V3i ......... TOTAL Original Geometry Count = 17    (23508)
+LAYER M4mim ....... TOTAL Original Geometry Count = 0     (0)
+LAYER VTi ......... TOTAL Original Geometry Count = 42    (6755)
+LAYER AA .......... TOTAL Original Geometry Count = 305   (27116)
+LAYER GC .......... TOTAL Original Geometry Count = 281   (25697)
+LAYER CS .......... TOTAL Original Geometry Count = 1148  (113314)
+LAYER HV .......... TOTAL Original Geometry Count = 0     (0)
+LAYER M1 .......... TOTAL Original Geometry Count = 5325  (71586)
+LAYER V2 .......... TOTAL Original Geometry Count = 17    (22096)
+LAYER M2 .......... TOTAL Original Geometry Count = 22282 (55080)
+LAYER M3 .......... TOTAL Original Geometry Count = 12013 (32163)
+LAYER MT .......... TOTAL Original Geometry Count = 1822  (4867)
+----------------------------------------------------------------------------------
+--- RULECHECK RESULTS STATISTICS
+---
+RULECHECK AN.GC.1 ....... TOTAL Result Count = 0 (0)
+RULECHECK AN.CS.1 ....... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.1.M1 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.2.M1 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.VIA.1.V2 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.VIA.2.V2 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.1.M2 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.2.M2 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.VIA.1.V3 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.VIA.2.V3 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.1.M3 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.2.M3 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.VIA.1.VT ... TOTAL Result Count = 0 (0)
+RULECHECK AN.VIA.2.VT ... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.1.MT ... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.2.MT ... TOTAL Result Count = 0 (0)
+----------------------------------------------------------------------------------
+--- RULECHECK RESULTS STATISTICS (BY CELL)
+---
+----------------------------------------------------------------------------------
+--- SUMMARY
+---
+TOTAL CPU Time:                  4
+TOTAL REAL Time:                 5
+TOTAL Original Layer Geometries: 43252 (382182)
+TOTAL DRC RuleChecks Executed:   16
+TOTAL DRC Results Generated:     0 (0)

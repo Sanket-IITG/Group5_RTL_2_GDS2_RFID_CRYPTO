@@ -1,0 +1,86 @@
+Using libraries: crypto_rfid_top.nlib scl180_fs120
+Warning: In library crypto_rfid_top.nlib, no block views exist for block crypto_rfid_top. (LNK-064)
+Visiting block crypto_rfid_top.nlib:crypto_rfid_top_final.design
+Design 'crypto_rfid_top' was successfully linked.
+[icc2-lic Thu Nov 26 18:49:25 2026] Command 'report_timing' requires licenses
+[icc2-lic Thu Nov 26 18:49:25 2026] Sending authorization request for 'ICCompilerII'
+[icc2-lic Thu Nov 26 18:49:25 2026] Authorization request for 'ICCompilerII' failed (-5)
+[icc2-lic Thu Nov 26 18:49:25 2026] Sending authorization request for 'ICCompilerII-4'
+[icc2-lic Thu Nov 26 18:49:25 2026] Authorization request for 'ICCompilerII-4' failed (-5)
+[icc2-lic Thu Nov 26 18:49:25 2026] Sending authorization request for 'ICCompilerII-8'
+[icc2-lic Thu Nov 26 18:49:25 2026] Authorization request for 'ICCompilerII-8' succeeded
+[icc2-lic Thu Nov 26 18:49:25 2026] Sending authorization request for 'ICCompilerII-NX'
+[icc2-lic Thu Nov 26 18:49:25 2026] Authorization request for 'ICCompilerII-NX' succeeded
+[icc2-lic Thu Nov 26 18:49:25 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Thu Nov 26 18:49:25 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Thu Nov 26 18:49:25 2026] Count request for 'ICCompilerII-8' returned 0 
+[icc2-lic Thu Nov 26 18:49:25 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Thu Nov 26 18:49:26 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Thu Nov 26 18:49:26 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Thu Nov 26 18:49:26 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Thu Nov 26 18:49:26 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Thu Nov 26 18:49:26 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Thu Nov 26 18:49:26 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Thu Nov 26 18:49:26 2026] Count request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Thu Nov 26 18:49:26 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Thu Nov 26 18:49:27 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Thu Nov 26 18:49:27 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Thu Nov 26 18:49:27 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Thu Nov 26 18:49:27 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Thu Nov 26 18:49:27 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Thu Nov 26 18:49:27 2026] Check-out of alternate set of keys directly with queueing was successful
+Information: Timer using 1 threads
+Information: Corner ff: no PVT mismatches. (PVT-032)
+Information: Corner ss: no PVT mismatches. (PVT-032)
+Information: The stitching and editing of coupling caps is turned OFF for design 'crypto_rfid_top.nlib:crypto_rfid_top_final.design'. (TIM-125)
+Information: Design crypto_rfid_top_final has 3294 nets, 0 global routed, 3292 detail routed. (NEX-024)
+Information: The RC mode used is DR for design 'crypto_rfid_top'. (NEX-022)
+---extraction options---
+Corner: ss
+ late_cap_scale                : 1
+ late_res_scale                : 1
+ early_cap_scale               : 1
+ early_res_scale               : 1
+Corner: ff
+ late_cap_scale                : 1
+ late_res_scale                : 1
+ early_cap_scale               : 1
+ early_res_scale               : 1
+Global options:
+ reference_direction       : use_from_tluplus
+ real_metalfill_extraction : none
+ virtual_shield_extraction : true
+---app options---
+ host.max_cores                   : 1
+ extract.connect_open           : true
+ extract.enable_coupling_cap    : false
+Extracting design: crypto_rfid_top_final 
+Information: coupling capacitance is lumped to ground. (NEX-030)
+Information: 3292 nets are successfully extracted. (NEX-028)
+Warning: Advanced receiver model has not been enabled for detailed routed design. (TIM-204)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 3292, routed nets = 3292, across physical hierarchy nets = 0, parasitics cached nets = 3292, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 0. (TIM-112)
+************************************************************
+Timer Settings:
+Delay Calculation Style:                   auto
+Signal Integrity Analysis:                 disabled
+Timing Window Analysis:                    disabled
+Advanced Waveform Propagation:             disabled
+Variation Type:                            fixed_derate
+Clock Reconvergence Pessimism Removal:     disabled
+Advanced Receiver Model:                   disabled
+ML Acceleration:                           off
+************************************************************
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 50
+        -slack_lesser_than 0.50
+        -report_by design
+Design : crypto_rfid_top
+Version: U-2022.12-SP3
+Date   : Thu Nov 26 18:49:29 2026
+****************************************
+No paths.
+1

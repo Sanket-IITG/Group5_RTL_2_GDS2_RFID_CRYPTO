@@ -1,0 +1,480 @@
+
+
+
+                  ##################################################
+                  ##                                              ##
+                  ##         C A L I B R E    S Y S T E M         ##
+                  ##                                              ##
+                  ##             L V S   R E P O R T              ##
+                  ##                                              ##
+                  ##################################################
+
+
+
+REPORT FILE NAME:         crypto_rfid_top_lvs.report
+LAYOUT NAME:              svdb/crypto_rfid_top.sp ('crypto_rfid_top')
+SOURCE NAME:              /storage/EE5239G5/calibre_run/lvs/crypto_rfid_top_pnr_pg.spi ('crypto_rfid_top')
+RULE FILE:                lvs_runset.svf
+CREATION TIME:            Thu Nov 26 18:52:59 2026
+CURRENT DIRECTORY:        /storage/EE5239G5/calibre_run/lvs
+USER NAME:                EE5239G5
+CALIBRE VERSION:          v2022.4_37.20    Fri Dec 2 17:43:09 PST 2022
+
+
+
+                               OVERALL COMPARISON RESULTS
+
+
+
+                         #       ###################       _   _   
+                        #        #                 #       *   *   
+                   #   #         #     CORRECT     #         |     
+                    # #          #                 #       \___/  
+                     #           ###################               
+
+
+
+
+**************************************************************************************************************
+                                      CELL  SUMMARY
+**************************************************************************************************************
+
+  Result         Layout                        Source
+  -----------    -----------                   --------------
+  CORRECT        crypto_rfid_top               crypto_rfid_top
+
+
+
+**************************************************************************************************************
+                                      LVS PARAMETERS
+**************************************************************************************************************
+
+
+o LVS Setup:
+
+   // LVS COMPONENT TYPE PROPERTY
+   // LVS COMPONENT SUBTYPE PROPERTY
+   // LVS PIN NAME PROPERTY
+   LVS POWER NAME                         "VDD" "vdd" "VCC" "vcc" "VDDD" "VDD!" "vdd!" "VCC!" "vcc!" "AVDD" "DVDD"
+   LVS GROUND NAME                        "GND" "gnd" "VSS" "vss" "GNDD" "GND!" "gnd!" "VSS!" "vss!" "AVSS" "DVSS"
+   LVS CELL SUPPLY                        NO
+   LVS RECOGNIZE GATES                    ALL
+   // LVS HCELL REPORT
+   LVS IGNORE PORTS                       YES
+   LVS CHECK PORT NAMES                   YES
+   LVS IGNORE TRIVIAL NAMED PORTS         NO
+   LVS BUILTIN DEVICE PIN SWAP            YES
+   LVS ALL CAPACITOR PINS SWAPPABLE       NO
+   LVS DISCARD PINS BY DEVICE             NO
+   LVS SOFT SUBSTRATE PINS                NO
+   LVS INJECT LOGIC                       NO
+   LVS EXPAND UNBALANCED CELLS            YES
+   LVS FLATTEN INSIDE CELL                NO
+   LVS EXPAND SEED PROMOTIONS             NO
+   LVS PRESERVE PARAMETERIZED CELLS       NO
+   LVS GLOBALS ARE PORTS                  YES
+   LVS RELAX INITIAL CPOINTS              NONE
+   LVS REVERSE WL                         NO
+   // LVS NETLIST FILTER DEVICES          NO
+   // LVS PRESERVE BOX PORTS              NO
+   LVS SPICE PREFER PINS                  NO
+   LVS SPICE SLASH IS SPACE               YES
+   LVS SPICE ALLOW FLOATING PINS          YES
+   // LVS SPICE ALLOW INLINE PARAMETERS     
+   LVS SPICE ALLOW UNQUOTED STRINGS       NO
+   LVS SPICE CONDITIONAL LDD              NO
+   LVS SPICE CULL PRIMITIVE SUBCIRCUITS   NO
+   // LVS SPICE EXCLUDE CELL SOURCE
+   // LVS SPICE EXCLUDE CELL LAYOUT
+   LVS SPICE IMPLIED MOS AREA             NO
+   // LVS SPICE MULTIPLIER NAME
+   LVS SPICE OVERRIDE GLOBALS             NO
+   LVS SPICE REDEFINE PARAM               NO
+   LVS SPICE REPLICATE DEVICES            YES
+   LVS SPICE SCALE X PARAMETERS           NO
+   LVS SPICE STRICT WL                    NO
+   // LVS SPICE OPTION
+   LVS STRICT SUBTYPES                    NO
+   LVS EXACT SUBTYPES                     NO
+   LAYOUT CASE                            NO
+   SOURCE CASE                            YES
+   LVS COMPARE CASE                       NO
+   LVS COMPARE CASE STRICT                NO
+   LVS DOWNCASE DEVICE                    NO
+   LVS REPORT MAXIMUM                     2000
+   LVS PROPERTY RESOLUTION MAXIMUM        32
+   // LVS SIGNATURE MAXIMUM
+   LVS FILTER UNUSED OPTION               AB RC RE RG
+   LVS REPORT OPTION                      S
+   LVS REPORT UNITS                       YES
+   LVS SWAPPABLE HCELL PINS               GENERAL
+   // LVS NON USER NAME PORT
+   // LVS NON USER NAME NET
+   // LVS NON USER NAME INSTANCE
+   // LVS IGNORE DEVICE PIN
+   // LVS PREFER NETS FILTER SOURCE
+   // LVS PREFER NETS FILTER LAYOUT
+   LVS PREFER PORT NETS                   NO
+   LVS EXPAND ON ERROR                    NO
+   LVS EXPAND AMBIGUOUSLY HIGH SHORTED HCELLS NO
+
+   // Reduction
+
+   LVS REDUCE SERIES MOS                  NO
+   LVS REDUCE PARALLEL MOS                YES
+   LVS REDUCE SEMI SERIES MOS             NO
+   LVS REDUCE SPLIT GATES                 YES
+   LVS REDUCE PARALLEL BIPOLAR            YES
+   LVS REDUCE SERIES CAPACITORS           NO
+   LVS REDUCE PARALLEL CAPACITORS         NO
+   LVS REDUCE SERIES RESISTORS            YES
+   LVS REDUCE PARALLEL RESISTORS          YES
+   LVS REDUCE PARALLEL DIODES             YES
+
+   LVS REDUCE  Q(VD)  PARALLEL
+   LVS REDUCE  Q(VD5)  PARALLEL
+   LVS REDUCE  Q(VD10)  PARALLEL
+   LVS REDUCE  Q(VH)  PARALLEL
+   LVS REDUCE  Q(VH5)  PARALLEL
+   LVS REDUCE  Q(VH10)  PARALLEL
+   LVS REDUCE  Q(VDN5)  PARALLEL
+   LVS REDUCE  C(CL)  PARALLEL
+   LVS REDUCE  C(CH)  PARALLEL
+   LVS REDUCE  C(CH3)  PARALLEL
+   LVS REDUCE  C(ch53t)  PARALLEL
+   LVS REDUCE  C(CL3)  PARALLEL
+   LVS REDUCE  C(CB)  PARALLEL
+   LVS REDUCE  C(cmim_hc)  PARALLEL
+   LVS REDUCE  C(cmim_uhd)  PARALLEL
+   LVS REDUCE  C(cmim_stk)  PARALLEL
+   LVS REDUCE  C(cmim_uhdstk)  PARALLEL
+   LVS REDUCE  D(W3)  PARALLEL NO
+   LVS REDUCE  D(DW)  PARALLEL NO
+   LVS REDUCE  MN(NH)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MN(N5)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MN(N)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MN(n18hvt)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MN(n18lvt)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MP(P)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MP(p18hvt)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MP(p18lvt)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MP(PH)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MP(P5)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  dwn2psub  PARALLEL
+   LVS REDUCTION PRIORITY                 PARALLEL
+   
+   LVS SHORT EQUIVALENT NODES             NO
+
+   // Filter
+
+   LVS FILTER  D(DWN2PSUB)  OPEN
+
+   // Trace Property
+
+   TRACE PROPERTY  mp  w w 3
+   TRACE PROPERTY  mp  l l 3
+   TRACE PROPERTY  mn  w w 3
+   TRACE PROPERTY  mn  l l 3
+   TRACE PROPERTY  c(cl)  w w 3
+   TRACE PROPERTY  c(cl)  l l 3
+   TRACE PROPERTY  c(cl3)  w w 3
+   TRACE PROPERTY  c(cl3)  l l 3
+   TRACE PROPERTY  c(ch)  w w 3
+   TRACE PROPERTY  c(ch)  l l 3
+   TRACE PROPERTY  c(ch3)  w w 3
+   TRACE PROPERTY  c(ch3)  l l 3
+   TRACE PROPERTY  c(ch53t)  w w 3
+   TRACE PROPERTY  c(ch53t)  l l 3
+   TRACE PROPERTY  r(rl)  r r 10
+   TRACE PROPERTY  r(rt)  r r 10
+   TRACE PROPERTY  r(rt3)  r r 10
+   TRACE PROPERTY  r(ra)  r r 10
+   TRACE PROPERTY  r(rb)  r r 10
+   TRACE PROPERTY  r(rc)  r r 10
+   TRACE PROPERTY  r(rd)  r r 10
+   TRACE PROPERTY  r(re)  r r 10
+   TRACE PROPERTY  r(rg)  r r 10
+   TRACE PROPERTY  r(rh)  r r 10
+   TRACE PROPERTY  r(rw)  r r 10
+   TRACE PROPERTY  r(rf)  r r 10
+   TRACE PROPERTY  r(rk)  r r 10
+   TRACE PROPERTY  r(rm)  r r 10
+   TRACE PROPERTY  r(r1)  r r 10
+   TRACE PROPERTY  r(r2)  r r 10
+   TRACE PROPERTY  r(rb3)  r r 10
+   TRACE PROPERTY  r(ra3)  r r 10
+   TRACE PROPERTY  r(rc3)  r r 10
+   TRACE PROPERTY  r(mr2)  r r 10
+   TRACE PROPERTY  r(mr22t)  r r 10
+   TRACE PROPERTY  r(mr33t)  r r 10
+   TRACE PROPERTY  r(rd3)  r r 10
+   TRACE PROPERTY  r(r2d3)  r r 10
+   TRACE PROPERTY  r(re3)  r r 10
+   TRACE PROPERTY  r(rg3)  r r 10
+   TRACE PROPERTY  r(rh3)  r r 10
+   TRACE PROPERTY  r(rw3)  r r 10
+   TRACE PROPERTY  r(rf3)  r r 10
+   TRACE PROPERTY  r(rk3)  r r 10
+   TRACE PROPERTY  r(rm3)  r r 10
+   TRACE PROPERTY  r(r3)  r r 10
+   TRACE PROPERTY  c(cb)  c c 6
+   TRACE PROPERTY  c(cmim_hc)  c c 6
+   TRACE PROPERTY  c(cmim_uhd)  c c 6
+   TRACE PROPERTY  c(cmim_stk)  c c 6
+   TRACE PROPERTY  c(cmim_uhdstk)  c c 6
+   TRACE PROPERTY  c(cm32t)  l l 3
+   TRACE PROPERTY  c(cm32t)  nf nf 0
+   TRACE PROPERTY  c(cm33t)  l l 3
+   TRACE PROPERTY  c(cm33t)  nf nf 0
+   TRACE PROPERTY  c(usgcm32t)  l l 3
+   TRACE PROPERTY  c(usgcm32t)  nf nf 0
+   TRACE PROPERTY  c(usgcm33t)  l l 3
+   TRACE PROPERTY  c(usgcm33t)  nf nf 0
+   TRACE PROPERTY  d(ns)  a a 10
+   TRACE PROPERTY  d(dn)  a a 10
+   TRACE PROPERTY  d(n3)  a a 10
+   TRACE PROPERTY  d(dn50)  a a 10
+   TRACE PROPERTY  d(ps)  a a 10
+   TRACE PROPERTY  d(dp)  a a 10
+   TRACE PROPERTY  d(p3)  a a 10
+   TRACE PROPERTY  d(dp50)  a a 10
+   TRACE PROPERTY  d(nwldio_nc)  a a 10
+   TRACE PROPERTY  d(ns)  p p 10
+   TRACE PROPERTY  d(dn)  p p 10
+   TRACE PROPERTY  d(n3)  p p 10
+   TRACE PROPERTY  d(dn50)  p p 10
+   TRACE PROPERTY  d(ps)  p p 10
+   TRACE PROPERTY  d(dp)  p p 10
+   TRACE PROPERTY  d(p3)  p p 10
+   TRACE PROPERTY  d(dp50)  p p 10
+   TRACE PROPERTY  d(nwldio_nc)  p p 10
+   TRACE PROPERTY  q(vd)  m m 0
+   TRACE PROPERTY  q(vd5)  m m 0
+   TRACE PROPERTY  q(vd10)  m m 0
+   TRACE PROPERTY  q(vh)  m m 0
+   TRACE PROPERTY  q(vh5)  m m 0
+   TRACE PROPERTY  q(vh10)  m m 0
+   TRACE PROPERTY  q(vdn5)  m m 0
+   TRACE PROPERTY  q(vpnp18_s)  a a 10
+   TRACE PROPERTY  q(vpnp33_s)  a a 10
+   TRACE PROPERTY  q(vnpn18_s)  a a 10
+   TRACE PROPERTY  q(vpnp18_s)  p p 10
+   TRACE PROPERTY  q(vpnp33_s)  p p 10
+   TRACE PROPERTY  q(vnpn18_s)  p p 10
+   TRACE PROPERTY  mn(nh)  w w 3
+   TRACE PROPERTY  mn(nh)  l l 3
+   TRACE PROPERTY  mn(n5)  w w 3
+   TRACE PROPERTY  mn(n5)  l l 3
+   TRACE PROPERTY  mn(n)  w w 3
+   TRACE PROPERTY  mn(n)  l l 3
+   TRACE PROPERTY  mn(n18hvt)  w w 3
+   TRACE PROPERTY  mn(n18hvt)  l l 3
+   TRACE PROPERTY  mn(n18lvt)  w w 3
+   TRACE PROPERTY  mn(n18lvt)  l l 3
+   TRACE PROPERTY  mp(p)  w w 3
+   TRACE PROPERTY  mp(p)  l l 3
+   TRACE PROPERTY  mp(p18hvt)  w w 3
+   TRACE PROPERTY  mp(p18hvt)  l l 3
+   TRACE PROPERTY  mp(p18lvt)  w w 3
+   TRACE PROPERTY  mp(p18lvt)  l l 3
+   TRACE PROPERTY  mp(ph)  w w 3
+   TRACE PROPERTY  mp(ph)  l l 3
+   TRACE PROPERTY  mp(p5)  w w 3
+   TRACE PROPERTY  mp(p5)  l l 3
+   TRACE PROPERTY  d(dnpwcpl18)  a a 10
+   TRACE PROPERTY  d(dnpwcpl18)  p p 10
+   TRACE PROPERTY  d(dnpwcpl5)  a a 10
+   TRACE PROPERTY  d(dnpwcpl5)  p p 10
+   TRACE PROPERTY  d(dpnwcpl18)  a a 10
+   TRACE PROPERTY  d(dpnwcpl18)  p p 10
+   TRACE PROPERTY  d(dpnwcpl5)  a a 10
+   TRACE PROPERTY  d(dpnwcpl5)  p p 10
+
+
+
+                   CELL COMPARISON RESULTS ( TOP LEVEL )
+
+
+
+                         #       ###################       _   _   
+                        #        #                 #       *   *   
+                   #   #         #     CORRECT     #         |     
+                    # #          #                 #       \___/  
+                     #           ###################               
+
+
+
+LAYOUT CELL NAME:         crypto_rfid_top
+SOURCE CELL NAME:         crypto_rfid_top
+
+--------------------------------------------------------------------------------------------------------------
+
+INITIAL NUMBERS OF OBJECTS
+--------------------------
+
+                Layout    Source         Component Type
+                ------    ------         --------------
+ Nets:           21731     21731
+
+ Instances:      24131     24122    *    MN (4 pins)
+                 25242     25228    *    MP (4 pins)
+                    66        26    *    D (2 pins)
+                ------    ------
+ Total Inst:     49439     49376
+
+
+NUMBERS OF OBJECTS AFTER TRANSFORMATION
+---------------------------------------
+
+                Layout    Source         Component Type
+                ------    ------         --------------
+ Nets:           13429     13429
+
+ Instances:       4392      4392         MN (4 pins)
+                  4399      4399         MP (4 pins)
+                    16        16         D (2 pins)
+                  7047      7047         INV (2 pins)
+                  2368      2368         NAND2 (3 pins)
+                    25        25         NAND3 (4 pins)
+                     6         6         NAND4 (5 pins)
+                   221       221         NOR2 (3 pins)
+                    26        26         NOR3 (4 pins)
+                     6         6         NOR4 (5 pins)
+                   189       189         AOI_2_1 (4 pins)
+                     5         5         AOI_2_1_1 (5 pins)
+                   315       315         AOI_2_2 (5 pins)
+                     5         5         AOI_2_2_1 (6 pins)
+                    25        25         AOI_3_1 (5 pins)
+                    17        17         AOI_3_1_1 (6 pins)
+                     2         2         AOI_3_2_1 (7 pins)
+                    63        63         OAI_2_1 (4 pins)
+                    55        55         OAI_2_1_1 (5 pins)
+                    62        62         OAI_2_2 (5 pins)
+                   655       655         OAI_2_2_2 (7 pins)
+                     2         2         OAI_3_1 (5 pins)
+                     1         1         OAI_3_1_1 (6 pins)
+                     1         1         OAI_3_2_1 (7 pins)
+                     5         5         SDW2 (3 pins)
+                     8         8         SUP2 (3 pins)
+                    36        36         SPDW_2_1 (4 pins)
+                     2         2         SPDW_2_2_2 (7 pins)
+                    43        43         SPUP_2_1 (4 pins)
+                     1         1         SPUP_2_2_2 (7 pins)
+                    43        43         SPMN((2+1)*1) (6 pins)
+                    36        36         SPMP((2+1)*1) (6 pins)
+                ------    ------
+ Total Inst:     20077     20077
+
+
+       * = Number of objects in layout different from number in source.
+
+
+
+**************************************************************************************************************
+                               INFORMATION AND WARNINGS
+**************************************************************************************************************
+
+
+                  Matched    Matched    Unmatched    Unmatched    Component
+                   Layout     Source       Layout       Source    Type
+                  -------    -------    ---------    ---------    ---------
+   Nets:            13429      13429            0            0
+
+   Instances:        4392       4392            0            0    MN(N)
+                     4399       4399            0            0    MP(P)
+                        8          8            0            0    D(DN)
+                        8          8            0            0    D(DP)
+                     7047       7047            0            0    INV
+                     2368       2368            0            0    NAND2
+                       25         25            0            0    NAND3
+                        6          6            0            0    NAND4
+                      221        221            0            0    NOR2
+                       26         26            0            0    NOR3
+                        6          6            0            0    NOR4
+                      189        189            0            0    AOI_2_1
+                        5          5            0            0    AOI_2_1_1
+                      315        315            0            0    AOI_2_2
+                        5          5            0            0    AOI_2_2_1
+                       25         25            0            0    AOI_3_1
+                       17         17            0            0    AOI_3_1_1
+                        2          2            0            0    AOI_3_2_1
+                       63         63            0            0    OAI_2_1
+                       55         55            0            0    OAI_2_1_1
+                       62         62            0            0    OAI_2_2
+                      655        655            0            0    OAI_2_2_2
+                        2          2            0            0    OAI_3_1
+                        1          1            0            0    OAI_3_1_1
+                        1          1            0            0    OAI_3_2_1
+                        5          5            0            0    SDW2
+                        8          8            0            0    SUP2
+                       36         36            0            0    SPDW_2_1
+                        2          2            0            0    SPDW_2_2_2
+                       43         43            0            0    SPUP_2_1
+                        1          1            0            0    SPUP_2_2_2
+                       43         43            0            0    SPMN((2+1)*1)
+                       36         36            0            0    SPMP((2+1)*1)
+                  -------    -------    ---------    ---------
+   Total Inst:      20077      20077            0            0
+
+
+o Statistics:
+
+   24 isolated layout nets were found.
+   24 isolated source nets were found.
+
+   40 layout instances were filtered and their pins removed from adjoining nets.
+
+   3333 layout mos transistors were reduced to 1550.  41 connecting nets were deleted.
+     1702 mos transistors were deleted by parallel reduction.
+     81 mos transistors and 41 connecting nets were deleted by split-gate reduction.
+   3301 source mos transistors were reduced to 1541.  41 connecting nets were deleted.
+     1679 mos transistors were deleted by parallel reduction.
+     81 mos transistors and 41 connecting nets were deleted by split-gate reduction.
+
+   16 parallel layout diodes were reduced to 6.
+   16 parallel source diodes were reduced to 6.
+
+
+o Isolated Layout Nets:
+
+      (Layout nets which are not connected to any instances or ports).
+
+   PADDR[9] PADDR[30] PADDR[19] PADDR[28] PADDR[17] PADDR[8] PADDR[31] PADDR[29] PADDR[12]
+   PADDR[27] PADDR[10] PADDR[23] PADDR[26] PADDR[24] PADDR[25] PADDR[13] PADDR[22] PADDR[15]
+   PADDR[16] PADDR[21] PADDR[14] PADDR[18] PADDR[20] PADDR[11]
+
+
+o Isolated Source Nets:
+
+      (Source nets which are not connected to any instances or ports).
+
+   paddr[8] paddr[9] paddr[10] paddr[11] paddr[12] paddr[13] paddr[14] paddr[15] paddr[16]
+   paddr[17] paddr[18] paddr[19] paddr[20] paddr[21] paddr[22] paddr[23] paddr[24] paddr[25]
+   paddr[26] paddr[27] paddr[28] paddr[29] paddr[30] paddr[31]
+
+
+o Initial Correspondence Points:
+
+   Nets:         VDD VSS PWRITE CLK HFSNET_0 PRDATA[1] HFSNET_1 PRDATA[0] PWDATA[21] PRDATA[3]
+                 PRDATA[7] PRDATA[6] PRDATA[30] PRDATA[17] PRDATA[28] PRDATA[4] PRDATA[29]
+                 PRDATA[5] PRDATA[23] PRDATA[22] PRDATA[26] PRDATA[25] PRDATA[18] PRDATA[11]
+                 PRDATA[24] PRDATA[9] PRDATA[8] PRDATA[16] PWDATA[27] PWDATA[7] PENABLE
+                 PWDATA[31] PADDR[1] PRDATA[27] PWDATA[22] PRDATA[10] PWDATA[29] RFID_RX_BIT
+                 PWDATA[4] PADDR[2] PADDR[6] PADDR[4] PWDATA[0] PWDATA[5] PWDATA[12] RST_N
+                 PRDATA[2] PWDATA[1] PRDATA[31] PWDATA[26] PWDATA[17] PWDATA[9] PRDATA[13]
+                 PRDATA[19] PRDATA[21] PWDATA[3] PWDATA[11] RFID_TX_BIT PRDATA[20] PRDATA[12]
+                 PSEL PADDR[0] PWDATA[23] PWDATA[10] PWDATA[24] PWDATA[28] PWDATA[8] PWDATA[19]
+                 PWDATA[14] PWDATA[20] PWDATA[18] PADDR[5] PADDR[3] PWDATA[13] PWDATA[25]
+                 PWDATA[16] PWDATA[30] PRDATA[15] PREADY PRDATA[14] PWDATA[6] PWDATA[15]
+                 PWDATA[2] PADDR[7] PADDR[11] PADDR[20] PADDR[18] PADDR[14] PADDR[21] PADDR[16]
+                 PADDR[15] PADDR[22] PADDR[13] PADDR[25] PADDR[24] PADDR[26] PADDR[23] PADDR[10]
+                 PADDR[27] PADDR[12] PADDR[29] PADDR[31] PADDR[8] PADDR[17] PADDR[28] PADDR[19]
+                 PADDR[30] PADDR[9]
+
+
+**************************************************************************************************************
+                                         SUMMARY
+**************************************************************************************************************
+
+Total CPU Time:      1 sec
+Total Elapsed Time:  1 sec

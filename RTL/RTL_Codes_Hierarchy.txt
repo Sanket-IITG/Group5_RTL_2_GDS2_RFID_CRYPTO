@@ -1,0 +1,13 @@
+crypto_rfid_top                         
+│
+├── oversampler_inst  : dbb_oversampler          
+│
+├── decoder_inst      : dbb_decoder             
+│
+└── cipher_inst       : present_80_cipher       
+    │
+    ├── sbox_layer[0..15].sbox_inst : present_sbox   
+    │
+    ├── key_sbox_inst              : present_sbox    
+    │
+    └── pbox_inst                  : present_pbox    

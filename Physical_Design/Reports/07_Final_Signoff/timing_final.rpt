@@ -1,0 +1,832 @@
+[icc2-lic Thu Nov 26 18:48:55 2026] Command 'report_timing' requires licenses
+[icc2-lic Thu Nov 26 18:48:55 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Thu Nov 26 18:48:55 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Thu Nov 26 18:48:55 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Thu Nov 26 18:48:55 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Thu Nov 26 18:48:55 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Thu Nov 26 18:48:55 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Thu Nov 26 18:48:55 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Thu Nov 26 18:48:55 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Thu Nov 26 18:48:55 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Thu Nov 26 18:48:55 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Thu Nov 26 18:48:55 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Thu Nov 26 18:48:55 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Thu Nov 26 18:48:55 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Thu Nov 26 18:48:55 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Thu Nov 26 18:48:55 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Thu Nov 26 18:48:55 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Thu Nov 26 18:48:55 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Thu Nov 26 18:48:55 2026] Check-out of alternate set of keys directly with queueing was successful
+Information: Timer using 1 threads
+Information: Corner ff: no PVT mismatches. (PVT-032)
+Information: Corner ss: no PVT mismatches. (PVT-032)
+Information: The stitching and editing of coupling caps is turned OFF for design 'crypto_rfid_top.nlib:crypto_rfid_top_eco_ant3.design'. (TIM-125)
+Information: Design crypto_rfid_top_eco_ant3 has 3294 nets, 0 global routed, 3292 detail routed. (NEX-024)
+Information: The RC mode used is DR for design 'crypto_rfid_top'. (NEX-022)
+---extraction options---
+Corner: ss
+ late_cap_scale                : 1
+ late_res_scale                : 1
+ early_cap_scale               : 1
+ early_res_scale               : 1
+Corner: ff
+ late_cap_scale                : 1
+ late_res_scale                : 1
+ early_cap_scale               : 1
+ early_res_scale               : 1
+Global options:
+ reference_direction       : use_from_tluplus
+ real_metalfill_extraction : none
+ virtual_shield_extraction : true
+---app options---
+ host.max_cores                   : 1
+ extract.connect_open           : true
+ extract.enable_coupling_cap    : false
+Extracting design: crypto_rfid_top_eco_ant3 
+Information: coupling capacitance is lumped to ground. (NEX-030)
+Information: 3292 nets are successfully extracted. (NEX-028)
+Warning: Advanced receiver model has not been enabled for detailed routed design. (TIM-204)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 3292, routed nets = 3292, across physical hierarchy nets = 0, parasitics cached nets = 3292, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 0. (TIM-112)
+************************************************************
+Timer Settings:
+Delay Calculation Style:                   auto
+Signal Integrity Analysis:                 disabled
+Timing Window Analysis:                    disabled
+Advanced Waveform Propagation:             disabled
+Variation Type:                            fixed_derate
+Clock Reconvergence Pessimism Removal:     disabled
+Advanced Receiver Model:                   disabled
+ML Acceleration:                           off
+************************************************************
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 20
+        -report_by design
+Design : crypto_rfid_top
+Version: U-2022.12-SP3
+Date   : Thu Nov 26 18:48:58 2026
+****************************************
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[22] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2213/ZN (nd02d0)                                0.35     13.42 f
+  U2375/ZN (oai211d1)                              0.95     14.37 r
+  prdata[22] (out)                                 0.01     14.39 r
+  data arrival time                                         14.39
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.39
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.75
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[28] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2219/ZN (nd02d0)                                0.23     13.31 f
+  U2339/ZN (oai211d1)                              1.03     14.34 r
+  prdata[28] (out)                                 0.02     14.36 r
+  data arrival time                                         14.36
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.36
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.78
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[10] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2297/ZN (nd12d0)                                0.21     13.29 f
+  U2298/ZN (oai211d1)                              1.02     14.31 r
+  prdata[10] (out)                                 0.02     14.33 r
+  data arrival time                                         14.33
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.33
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.81
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[27] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2218/ZN (nd02d0)                                0.25     13.32 f
+  U2342/ZN (oai211d1)                              0.95     14.28 r
+  prdata[27] (out)                                 0.02     14.30 r
+  data arrival time                                         14.30
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.30
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.84
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[9] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2204/ZN (nd12d0)                                0.23     13.31 f
+  U2293/ZN (oai211d1)                              0.93     14.24 r
+  prdata[9] (out)                                  0.02     14.26 r
+  data arrival time                                         14.26
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.26
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.88
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[17] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2208/ZN (nd02d0)                                0.22     13.30 f
+  U2366/ZN (oai211d1)                              0.93     14.23 r
+  prdata[17] (out)                                 0.01     14.24 r
+  data arrival time                                         14.24
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.24
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.90
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[30] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2221/ZN (nd02d0)                                0.29     13.36 f
+  U2333/ZN (oai211d1)                              0.87     14.23 r
+  prdata[30] (out)                                 0.01     14.24 r
+  data arrival time                                         14.24
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.24
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.90
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[29] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2220/ZN (nd02d0)                                0.25     13.32 f
+  U2336/ZN (oai211d1)                              0.88     14.20 r
+  prdata[29] (out)                                 0.01     14.21 r
+  data arrival time                                         14.21
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.21
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.93
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[26] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2217/ZN (nd02d0)                                0.23     13.31 f
+  U2345/ZN (oai211d1)                              0.86     14.17 r
+  prdata[26] (out)                                 0.01     14.18 r
+  data arrival time                                         14.18
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.18
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.96
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[8] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2203/ZN (nd12d0)                                0.19     13.27 f
+  U2289/ZN (oai211d1)                              0.86     14.13 r
+  prdata[8] (out)                                  0.01     14.14 r
+  data arrival time                                         14.14
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.14
+  ------------------------------------------------------------------------
+  slack (MET)                                                1.00
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[23] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2214/ZN (nd02d0)                                0.28     13.35 f
+  U2372/ZN (oai211d1)                              0.76     14.12 r
+  prdata[23] (out)                                 0.01     14.12 r
+  data arrival time                                         14.12
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.12
+  ------------------------------------------------------------------------
+  slack (MET)                                                1.02
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[31] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2222/ZN (nd02d0)                                0.23     13.31 f
+  U2330/ZN (oai211d1)                              0.78     14.09 r
+  prdata[31] (out)                                 0.01     14.10 r
+  data arrival time                                         14.10
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.10
+  ------------------------------------------------------------------------
+  slack (MET)                                                1.04
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[11] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2281/ZN (nd12d0)                                0.21     13.29 f
+  U2282/ZN (oai211d1)                              0.79     14.09 r
+  prdata[11] (out)                                 0.01     14.09 r
+  data arrival time                                         14.09
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.09
+  ------------------------------------------------------------------------
+  slack (MET)                                                1.05
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[21] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2212/ZN (nd02d0)                                0.26     13.34 f
+  U2357/ZN (oai211d1)                              0.70     14.04 r
+  prdata[21] (out)                                 0.01     14.05 r
+  data arrival time                                         14.05
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.05
+  ------------------------------------------------------------------------
+  slack (MET)                                                1.09
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[16] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2207/ZN (nd02d0)                                0.26     13.34 f
+  U2369/ZN (oai211d1)                              0.70     14.03 r
+  prdata[16] (out)                                 0.01     14.04 r
+  data arrival time                                         14.04
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.04
+  ------------------------------------------------------------------------
+  slack (MET)                                                1.10
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[18] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2209/ZN (nd02d0)                                0.28     13.36 f
+  U2363/ZN (oai211d1)                              0.68     14.03 r
+  prdata[18] (out)                                 0.00     14.04 r
+  data arrival time                                         14.04
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.04
+  ------------------------------------------------------------------------
+  slack (MET)                                                1.10
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[25] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2216/ZN (nd02d0)                                0.24     13.31 f
+  U2348/ZN (oai211d1)                              0.72     14.03 r
+  prdata[25] (out)                                 0.00     14.03 r
+  data arrival time                                         14.03
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.03
+  ------------------------------------------------------------------------
+  slack (MET)                                                1.11
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[19] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2210/ZN (nd02d0)                                0.27     13.35 f
+  U2360/ZN (oai211d1)                              0.67     14.02 r
+  prdata[19] (out)                                 0.01     14.02 r
+  data arrival time                                         14.02
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.02
+  ------------------------------------------------------------------------
+  slack (MET)                                                1.12
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[20] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2211/ZN (nd02d0)                                0.31     13.38 f
+  U2354/ZN (oai211d1)                              0.63     14.02 r
+  prdata[20] (out)                                 0.00     14.02 r
+  data arrival time                                         14.02
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.02
+  ------------------------------------------------------------------------
+  slack (MET)                                                1.12
+
+
+
+  Startpoint: psel (input port clocked by clk)
+  Endpoint: prdata[13] (output port clocked by clk)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.14      1.14
+  input external delay                             7.00      8.14 r
+  psel (in)                                        0.00      8.14 r
+  U2172/ZN (nd02d0)                                0.36      8.50 f
+  U2171/ZN (nr04d0)                                0.58      9.07 r
+  U2167/ZN (nd12d0)                                0.53      9.60 f
+  U2177/ZN (nr02d0)                                1.39     11.00 r
+  U2087/ZN (nd02d0)                                1.01     12.01 f
+  U2145/ZN (inv0d1)                                1.07     13.08 r
+  U2206/ZN (nd12d0)                                0.21     13.29 f
+  U2295/ZN (oai211d1)                              0.72     14.01 r
+  prdata[13] (out)                                 0.01     14.02 r
+  data arrival time                                         14.02
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (propagated)                 1.14     21.14
+  clock uncertainty                               -2.00     19.14
+  output external delay                           -4.00     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -14.02
+  ------------------------------------------------------------------------
+  slack (MET)                                                1.12
+
+
+1

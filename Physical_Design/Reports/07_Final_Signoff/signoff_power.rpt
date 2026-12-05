@@ -1,0 +1,93 @@
+[icc2-lic Thu Nov 26 18:49:29 2026] Command 'report_power' requires licenses
+[icc2-lic Thu Nov 26 18:49:29 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Thu Nov 26 18:49:29 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Thu Nov 26 18:49:29 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Thu Nov 26 18:49:29 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Thu Nov 26 18:49:29 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Thu Nov 26 18:49:29 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Thu Nov 26 18:49:29 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Thu Nov 26 18:49:29 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Thu Nov 26 18:49:29 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Thu Nov 26 18:49:29 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Thu Nov 26 18:49:29 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Thu Nov 26 18:49:29 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Thu Nov 26 18:49:29 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Thu Nov 26 18:49:29 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Thu Nov 26 18:49:29 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Thu Nov 26 18:49:29 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Thu Nov 26 18:49:29 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Thu Nov 26 18:49:29 2026] Check-out of alternate set of keys directly with queueing was successful
+****************************************
+Report : power
+        -significant_digits 2
+Design : crypto_rfid_top
+Version: U-2022.12-SP3
+Date   : Thu Nov 26 18:49:29 2026
+****************************************
+Information: Activity propagation will be performed for scenario func_ff.
+Information: Doing activity propagation for mode 'func' and corner 'ff' with effort level 'medium'. (POW-024)
+Information: Timer-derived activity data is cached on scenario func_ff (POW-052)
+Infomation: Fast mode activity propagation power.rtl_activity_annotation setup is ignored. Always use accurate mode.
+Information: Running switching activity propagation in scalar mode!
+
+ **** Information : No. of simulation cycles = 7 ****
+Mode: func
+Corner: ff
+Scenario: func_ff
+Voltage: 1.62
+Temperature: 125.00
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1pF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.00 (default)
+VSS (ground) probability 1.00 (default)
+Warning: Power table extrapolation (extrapolation mode) for port CDN on cell rst_sync_0_reg for parameter Tinp. Lowest table value = 0.020000, highest table value = 3.000000, value = 0.000420 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Q on cell rst_sync_0_reg for parameter Tinp. Lowest table value = 0.020000, highest table value = 3.000000, value = 0.000401 (POW-046)
+Warning: Rise-Fall toggles on pin U2229/ZN are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Rise-Fall toggles on pin U2268/Z are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Rise-Fall toggles on pin HFSINV_231_1/ZN are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Rise-Fall toggles on pin U2270/ZN are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Rise-Fall toggles on pin U2378/ZN are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Rise-Fall toggles on pin U2380/ZN are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Rise-Fall toggles on pin U2381/ZN are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Rise-Fall toggles on pin U2476/ZN are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Rise-Fall toggles on pin U2477/ZN are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Rise-Fall toggles on pin U2481/ZN are impossible given input states; converted to zero toggles. (POW-069)
+Note - message 'POW-069' limit (10) exceeded. Remainder will be suppressed.
+Warning: Power table extrapolation (extrapolation mode) for port Z on cell ctosc_dly_trglat_inst_380 for parameter Tinp. Lowest table value = 0.020000, highest table value = 3.000000, value = 0.000954 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CDN on cell rst_sync_1_reg for parameter Tinp. Lowest table value = 0.020000, highest table value = 3.000000, value = 0.000458 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port QN on cell rst_sync_1_reg for parameter Tinp. Lowest table value = 0.020000, highest table value = 3.000000, value = 0.000458 (POW-046)
+
+  Cell Internal Power    = 3.03e+09 pW ( 78.5%)
+  Net Switching Power    = 8.30e+08 pW ( 21.5%)
+Total Dynamic Power      = 3.86e+09 pW (100.0%)
+
+Cell Leakage Power       = 1.20e+06 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+memory                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+black_box                -1.63e+02               0.00e+00               3.48e+01              -1.29e+02    ( -0.0%)         
+clock_network             3.01e+09               7.04e+08               6.61e+04               3.71e+09    ( 96.0%)        i
+register                  1.07e+07               2.05e+06               8.56e+05               1.36e+07    (  0.4%)         
+sequential                0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+combinational             1.54e+07               1.24e+08               2.80e+05               1.40e+08    (  3.6%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                     3.03e+09 pW            8.30e+08 pW            1.20e+06 pW            3.87e+09 pW
+1
