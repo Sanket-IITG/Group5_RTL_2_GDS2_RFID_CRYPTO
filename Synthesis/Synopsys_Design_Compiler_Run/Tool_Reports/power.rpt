@@ -1,0 +1,58 @@
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : crypto_rfid_top
+Version: T-2022.03-SP5
+Date   : Fri Oct  9 16:12:51 2026
+****************************************
+
+
+Library(s) Used:
+
+    tsl18fs120_scl_ss (File: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ss/tsl18fs120_scl_ss.db)
+
+
+Operating Conditions: tsl18fs120_scl_ss   Library: tsl18fs120_scl_ss
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+crypto_rfid_top        140000            tsl18fs120_scl_ss
+
+
+Global Operating Voltage = 1.62 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =   2.7964 mW   (92%)
+  Net Switching Power  = 240.2765 uW    (8%)
+                         ---------
+Total Dynamic Power    =   3.0367 mW  (100%)
+
+Cell Leakage Power     =   1.4183 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      2.7838            0.0000            0.0000            2.7838  (  91.63%)  i
+register       8.6539e-03        3.5924e-03        9.5081e+05        1.3197e-02  (   0.43%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational  4.0227e-03            0.2367        4.6751e+05            0.2412  (   7.94%)
+--------------------------------------------------------------------------------------------------
+Total              2.7964 mW         0.2403 mW     1.4183e+06 pW         3.0381 mW
+1

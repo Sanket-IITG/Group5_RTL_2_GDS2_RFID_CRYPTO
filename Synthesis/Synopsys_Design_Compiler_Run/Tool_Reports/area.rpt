@@ -1,0 +1,80 @@
+ 
+****************************************
+Report : area
+Design : crypto_rfid_top
+Version: T-2022.03-SP5
+Date   : Fri Oct  9 16:12:51 2026
+****************************************
+
+Library(s) Used:
+
+    tsl18fs120_scl_ss (File: /storage/PDK_iitg/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ss/tsl18fs120_scl_ss.db)
+
+Number of ports:                          657
+Number of nets:                          4604
+Number of cells:                         4026
+Number of combinational cells:           2914
+Number of sequential cells:              1089
+Number of macros/black boxes:               0
+Number of buf/inv:                        768
+Number of references:                      44
+
+Combinational area:              49420.429976
+Buf/Inv area:                     5897.649981
+Noncombinational area:           71721.540665
+Macro/Black Box area:                0.000000
+Net Interconnect area:            5958.638274
+
+Total cell area:                121141.970641
+Total area:                     127100.608915
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area             Local cell area
+                                  --------------------  ------------------------------ 
+Hierarchical cell                 Absolute     Percent  Combi-      Noncombi-   Black-
+                                  Total        Total    national    national    boxes   Design
+--------------------------------  -----------  -------  ----------  ----------  ------  -----------------
+crypto_rfid_top                   121141.9706    100.0  31146.4899  50185.3205  0.0000  crypto_rfid_top
+cipher_inst                        28203.3702     23.3   9339.3301  14225.7601  0.0000  present_80_cipher
+cipher_inst/key_sbox_inst            272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_0
+cipher_inst/pbox_inst                  0.0000      0.0      0.0000      0.0000  0.0000  present_pbox
+cipher_inst/sbox_layer[0].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_16
+cipher_inst/sbox_layer[10].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_6
+cipher_inst/sbox_layer[11].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_5
+cipher_inst/sbox_layer[12].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_4
+cipher_inst/sbox_layer[13].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_3
+cipher_inst/sbox_layer[14].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_2
+cipher_inst/sbox_layer[15].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_1
+cipher_inst/sbox_layer[1].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_15
+cipher_inst/sbox_layer[2].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_14
+cipher_inst/sbox_layer[3].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_13
+cipher_inst/sbox_layer[4].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_12
+cipher_inst/sbox_layer[5].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_11
+cipher_inst/sbox_layer[6].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_10
+cipher_inst/sbox_layer[7].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_9
+cipher_inst/sbox_layer[8].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_8
+cipher_inst/sbox_layer[9].sbox_inst
+                                     272.8400      0.2    272.8400      0.0000  0.0000  present_sbox_7
+decoder_inst                       10201.8101      8.4   3813.3900   6388.4201  0.0000  dbb_decoder
+oversampler_inst                    1404.9800      1.2    482.9400    922.0400  0.0000  dbb_oversampler
+--------------------------------  -----------  -------  ----------  ----------  ------  -----------------
+Total                                                   49420.4300  71721.5407  0.0000
+
+1

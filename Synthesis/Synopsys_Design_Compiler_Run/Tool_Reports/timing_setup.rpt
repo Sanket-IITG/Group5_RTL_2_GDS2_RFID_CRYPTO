@@ -1,0 +1,409 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'crypto_rfid_top' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : crypto_rfid_top
+Version: T-2022.03-SP5
+Date   : Fri Oct  9 16:12:50 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: tsl18fs120_scl_ss   Library: tsl18fs120_scl_ss
+Wire Load Model Mode: top
+
+  Startpoint: paddr[0] (input port clocked by clk)
+  Endpoint: prdata[0] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  crypto_rfid_top    140000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     7.00       7.00 f
+  paddr[0] (in)                            0.00       7.00 f
+  U1811/ZN (nr03d0)                        0.60       7.60 r
+  U1704/ZN (nd03d0)                        0.40       8.01 f
+  U1735/ZN (nr02d1)                        0.40       8.40 r
+  U1782/ZN (nd04d1)                        0.28       8.68 f
+  U1822/ZN (nr02d1)                        1.34      10.02 r
+  U1810/ZN (inv0d0)                        0.35      10.37 f
+  U1830/ZN (inv0d2)                        1.34      11.71 r
+  U1958/ZN (aoi22d1)                       0.30      12.01 f
+  U1706/ZN (nd03d0)                        1.19      13.21 r
+  prdata[0] (out)                          0.00      13.21 r
+  data arrival time                                  13.21
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  clock uncertainty                       -2.00      18.00
+  output external delay                   -4.00      14.00
+  data required time                                 14.00
+  -----------------------------------------------------------
+  data required time                                 14.00
+  data arrival time                                 -13.21
+  -----------------------------------------------------------
+  slack (MET)                                         0.79
+
+
+  Startpoint: paddr[0] (input port clocked by clk)
+  Endpoint: prdata[1] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  crypto_rfid_top    140000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     7.00       7.00 f
+  paddr[0] (in)                            0.00       7.00 f
+  U1811/ZN (nr03d0)                        0.60       7.60 r
+  U1704/ZN (nd03d0)                        0.40       8.01 f
+  U1735/ZN (nr02d1)                        0.40       8.40 r
+  U1782/ZN (nd04d1)                        0.28       8.68 f
+  U1822/ZN (nr02d1)                        1.34      10.02 r
+  U1810/ZN (inv0d0)                        0.35      10.37 f
+  U1830/ZN (inv0d2)                        1.34      11.71 r
+  U1955/ZN (aoi22d1)                       0.33      12.04 f
+  U1737/ZN (nd03d1)                        0.55      12.59 r
+  prdata[1] (out)                          0.00      12.59 r
+  data arrival time                                  12.59
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  clock uncertainty                       -2.00      18.00
+  output external delay                   -4.00      14.00
+  data required time                                 14.00
+  -----------------------------------------------------------
+  data required time                                 14.00
+  data arrival time                                 -12.59
+  -----------------------------------------------------------
+  slack (MET)                                         1.41
+
+
+  Startpoint: paddr[0] (input port clocked by clk)
+  Endpoint: prdata[3] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  crypto_rfid_top    140000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     7.00       7.00 f
+  paddr[0] (in)                            0.00       7.00 f
+  U1811/ZN (nr03d0)                        0.60       7.60 r
+  U1704/ZN (nd03d0)                        0.40       8.01 f
+  U1735/ZN (nr02d1)                        0.40       8.40 r
+  U1782/ZN (nd04d1)                        0.28       8.68 f
+  U1822/ZN (nr02d1)                        1.34      10.02 r
+  U1810/ZN (inv0d0)                        0.35      10.37 f
+  U1830/ZN (inv0d2)                        1.34      11.71 r
+  U2097/ZN (aoi22d1)                       0.32      12.03 f
+  U2099/ZN (oai211d1)                      0.52      12.55 r
+  prdata[3] (out)                          0.00      12.55 r
+  data arrival time                                  12.55
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  clock uncertainty                       -2.00      18.00
+  output external delay                   -4.00      14.00
+  data required time                                 14.00
+  -----------------------------------------------------------
+  data required time                                 14.00
+  data arrival time                                 -12.55
+  -----------------------------------------------------------
+  slack (MET)                                         1.45
+
+
+  Startpoint: paddr[0] (input port clocked by clk)
+  Endpoint: prdata[2] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  crypto_rfid_top    140000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     7.00       7.00 f
+  paddr[0] (in)                            0.00       7.00 f
+  U1811/ZN (nr03d0)                        0.60       7.60 r
+  U1704/ZN (nd03d0)                        0.40       8.01 f
+  U1735/ZN (nr02d1)                        0.40       8.40 r
+  U1782/ZN (nd04d1)                        0.28       8.68 f
+  U1822/ZN (nr02d1)                        1.34      10.02 r
+  U1810/ZN (inv0d0)                        0.35      10.37 f
+  U1830/ZN (inv0d2)                        1.34      11.71 r
+  U2093/ZN (aoi22d1)                       0.32      12.03 f
+  U2095/ZN (oai211d1)                      0.52      12.55 r
+  prdata[2] (out)                          0.00      12.55 r
+  data arrival time                                  12.55
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  clock uncertainty                       -2.00      18.00
+  output external delay                   -4.00      14.00
+  data required time                                 14.00
+  -----------------------------------------------------------
+  data required time                                 14.00
+  data arrival time                                 -12.55
+  -----------------------------------------------------------
+  slack (MET)                                         1.45
+
+
+  Startpoint: paddr[0] (input port clocked by clk)
+  Endpoint: prdata[10] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  crypto_rfid_top    140000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     7.00       7.00 f
+  paddr[0] (in)                            0.00       7.00 f
+  U1811/ZN (nr03d0)                        0.60       7.60 r
+  U1704/ZN (nd03d0)                        0.40       8.01 f
+  U1735/ZN (nr02d1)                        0.40       8.40 r
+  U1782/ZN (nd04d1)                        0.28       8.68 f
+  U1822/ZN (nr02d1)                        1.34      10.02 r
+  U1810/ZN (inv0d0)                        0.35      10.37 f
+  U1830/ZN (inv0d2)                        1.34      11.71 r
+  U1841/ZN (aoi22d1)                       0.32      12.03 f
+  U1715/ZN (nd02d1)                        0.51      12.54 r
+  prdata[10] (out)                         0.00      12.54 r
+  data arrival time                                  12.54
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  clock uncertainty                       -2.00      18.00
+  output external delay                   -4.00      14.00
+  data required time                                 14.00
+  -----------------------------------------------------------
+  data required time                                 14.00
+  data arrival time                                 -12.54
+  -----------------------------------------------------------
+  slack (MET)                                         1.46
+
+
+  Startpoint: paddr[0] (input port clocked by clk)
+  Endpoint: prdata[8] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  crypto_rfid_top    140000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     7.00       7.00 f
+  paddr[0] (in)                            0.00       7.00 f
+  U1811/ZN (nr03d0)                        0.60       7.60 r
+  U1704/ZN (nd03d0)                        0.40       8.01 f
+  U1735/ZN (nr02d1)                        0.40       8.40 r
+  U1782/ZN (nd04d1)                        0.28       8.68 f
+  U1822/ZN (nr02d1)                        1.34      10.02 r
+  U1810/ZN (inv0d0)                        0.35      10.37 f
+  U1830/ZN (inv0d2)                        1.34      11.71 r
+  U1833/ZN (aoi22d1)                       0.32      12.03 f
+  U1708/ZN (nd02d1)                        0.51      12.54 r
+  prdata[8] (out)                          0.00      12.54 r
+  data arrival time                                  12.54
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  clock uncertainty                       -2.00      18.00
+  output external delay                   -4.00      14.00
+  data required time                                 14.00
+  -----------------------------------------------------------
+  data required time                                 14.00
+  data arrival time                                 -12.54
+  -----------------------------------------------------------
+  slack (MET)                                         1.46
+
+
+  Startpoint: paddr[0] (input port clocked by clk)
+  Endpoint: prdata[7] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  crypto_rfid_top    140000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     7.00       7.00 f
+  paddr[0] (in)                            0.00       7.00 f
+  U1811/ZN (nr03d0)                        0.60       7.60 r
+  U1704/ZN (nd03d0)                        0.40       8.01 f
+  U1735/ZN (nr02d1)                        0.40       8.40 r
+  U1782/ZN (nd04d1)                        0.28       8.68 f
+  U1822/ZN (nr02d1)                        1.34      10.02 r
+  U1810/ZN (inv0d0)                        0.35      10.37 f
+  U1830/ZN (inv0d2)                        1.34      11.71 r
+  U1835/ZN (aoi22d1)                       0.32      12.03 f
+  U1724/ZN (nd02d1)                        0.51      12.54 r
+  prdata[7] (out)                          0.00      12.54 r
+  data arrival time                                  12.54
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  clock uncertainty                       -2.00      18.00
+  output external delay                   -4.00      14.00
+  data required time                                 14.00
+  -----------------------------------------------------------
+  data required time                                 14.00
+  data arrival time                                 -12.54
+  -----------------------------------------------------------
+  slack (MET)                                         1.46
+
+
+  Startpoint: paddr[0] (input port clocked by clk)
+  Endpoint: prdata[6] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  crypto_rfid_top    140000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     7.00       7.00 f
+  paddr[0] (in)                            0.00       7.00 f
+  U1811/ZN (nr03d0)                        0.60       7.60 r
+  U1704/ZN (nd03d0)                        0.40       8.01 f
+  U1735/ZN (nr02d1)                        0.40       8.40 r
+  U1782/ZN (nd04d1)                        0.28       8.68 f
+  U1822/ZN (nr02d1)                        1.34      10.02 r
+  U1810/ZN (inv0d0)                        0.35      10.37 f
+  U1830/ZN (inv0d2)                        1.34      11.71 r
+  U1849/ZN (aoi22d1)                       0.32      12.03 f
+  U1718/ZN (nd02d1)                        0.51      12.54 r
+  prdata[6] (out)                          0.00      12.54 r
+  data arrival time                                  12.54
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  clock uncertainty                       -2.00      18.00
+  output external delay                   -4.00      14.00
+  data required time                                 14.00
+  -----------------------------------------------------------
+  data required time                                 14.00
+  data arrival time                                 -12.54
+  -----------------------------------------------------------
+  slack (MET)                                         1.46
+
+
+  Startpoint: paddr[0] (input port clocked by clk)
+  Endpoint: prdata[5] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  crypto_rfid_top    140000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     7.00       7.00 f
+  paddr[0] (in)                            0.00       7.00 f
+  U1811/ZN (nr03d0)                        0.60       7.60 r
+  U1704/ZN (nd03d0)                        0.40       8.01 f
+  U1735/ZN (nr02d1)                        0.40       8.40 r
+  U1782/ZN (nd04d1)                        0.28       8.68 f
+  U1822/ZN (nr02d1)                        1.34      10.02 r
+  U1810/ZN (inv0d0)                        0.35      10.37 f
+  U1830/ZN (inv0d2)                        1.34      11.71 r
+  U1837/ZN (aoi22d1)                       0.32      12.03 f
+  U1722/ZN (nd02d1)                        0.51      12.54 r
+  prdata[5] (out)                          0.00      12.54 r
+  data arrival time                                  12.54
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  clock uncertainty                       -2.00      18.00
+  output external delay                   -4.00      14.00
+  data required time                                 14.00
+  -----------------------------------------------------------
+  data required time                                 14.00
+  data arrival time                                 -12.54
+  -----------------------------------------------------------
+  slack (MET)                                         1.46
+
+
+  Startpoint: paddr[0] (input port clocked by clk)
+  Endpoint: prdata[4] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  crypto_rfid_top    140000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     7.00       7.00 f
+  paddr[0] (in)                            0.00       7.00 f
+  U1811/ZN (nr03d0)                        0.60       7.60 r
+  U1704/ZN (nd03d0)                        0.40       8.01 f
+  U1735/ZN (nr02d1)                        0.40       8.40 r
+  U1782/ZN (nd04d1)                        0.28       8.68 f
+  U1822/ZN (nr02d1)                        1.34      10.02 r
+  U1810/ZN (inv0d0)                        0.35      10.37 f
+  U1830/ZN (inv0d2)                        1.34      11.71 r
+  U1839/ZN (aoi22d1)                       0.32      12.03 f
+  U1719/ZN (nd02d1)                        0.51      12.54 r
+  prdata[4] (out)                          0.00      12.54 r
+  data arrival time                                  12.54
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  clock uncertainty                       -2.00      18.00
+  output external delay                   -4.00      14.00
+  data required time                                 14.00
+  -----------------------------------------------------------
+  data required time                                 14.00
+  data arrival time                                 -12.54
+  -----------------------------------------------------------
+  slack (MET)                                         1.46
+
+
+1

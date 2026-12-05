@@ -1,0 +1,37 @@
+Warning: Neither event file or switching activity data present for power estimation. The command will propagate switching activity values for power calculation.  (PWR-246)
+Information: Running switching activity propagation with 4 threads!
+Information: Running averaged power analysis... (PWR-601)
+Information: Running power calculation with 4 threads. (PWR-602)
+****************************************
+Report : Averaged Power
+Design : crypto_rfid_top
+Version: T-2022.03-SP2
+Date   : Thu Nov 26 18:53:41 2026
+****************************************
+
+
+
+  Attributes
+  ----------
+      i  -  Including register clock pin internal power
+      u  -  User defined power group
+
+                        Internal  Switching  Leakage    Total
+Power Group             Power     Power      Power      Power   (     %)  Attrs
+--------------------------------------------------------------------------------
+clock_network           3.009e-03 7.039e-04 6.610e-08 3.713e-03 (96.00%)  i
+register                1.013e-05 1.688e-06 8.565e-07 1.268e-05 ( 0.33%)  
+combinational           1.535e-05 1.264e-04 2.796e-07 1.420e-04 ( 3.67%)  
+sequential                 0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+memory                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+io_pad                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+black_box               -1.635e-10
+                                     0.0000 3.483e-11 -1.287e-10 (-0.00%) 
+
+  Net Switching Power  = 8.320e-04   (21.51%)
+  Cell Internal Power  = 3.034e-03   (78.46%)
+  Cell Leakage Power   = 1.202e-06   ( 0.03%)
+                         ---------
+Total Power            = 3.867e-03  (100.00%)
+
+1
